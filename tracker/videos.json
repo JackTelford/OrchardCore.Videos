@@ -4123,14 +4123,14 @@
     "docs": [
       "src/docs/reference/modules/AuditTrail/README.md"
     ],
-    "status": "recorded",
+    "status": "in-review",
     "estimatedMinutes": 4.5,
     "words": 677,
     "contentCommit": "",
     "recordedBy": "wipke",
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
-    "pullRequest": "",
+    "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/411",
     "release": "",
     "youtubeId": "",
     "publishedOn": "",
