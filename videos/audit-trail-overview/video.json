@@ -23,7 +23,48 @@
     "Orchard Core",
     "Audit Trail"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:14",
+      "title": "Why an audit trail"
+    },
+    {
+      "time": "0:51",
+      "title": "Enable the module"
+    },
+    {
+      "time": "1:19",
+      "title": "Choose what to record"
+    },
+    {
+      "time": "1:56",
+      "title": "Make a change"
+    },
+    {
+      "time": "2:21",
+      "title": "Read the log"
+    },
+    {
+      "time": "3:26",
+      "title": "Event details"
+    },
+    {
+      "time": "4:00",
+      "title": "History of one item"
+    },
+    {
+      "time": "4:21",
+      "title": "Good to know"
+    },
+    {
+      "time": "5:09",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -45,5 +86,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.AuditTrail"
-  }
+  },
+  "length": "5:24"
 }
