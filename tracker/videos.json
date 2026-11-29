@@ -4413,14 +4413,14 @@
     "docs": [
       "src/docs/reference/modules/OpenId/README.md"
     ],
-    "status": "recorded",
+    "status": "in-review",
     "estimatedMinutes": 5.4,
     "words": 807,
     "contentCommit": "",
     "recordedBy": "wipke",
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
-    "pullRequest": "",
+    "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/422",
     "release": "",
     "youtubeId": "",
     "publishedOn": "",
