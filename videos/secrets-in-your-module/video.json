@@ -23,7 +23,48 @@
     "Orchard Core",
     "Secrets"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:13",
+      "title": "What users get"
+    },
+    {
+      "time": "1:13",
+      "title": "Start with the abstractions"
+    },
+    {
+      "time": "1:40",
+      "title": "Keep the value and the name"
+    },
+    {
+      "time": "2:07",
+      "title": "The display driver"
+    },
+    {
+      "time": "3:07",
+      "title": "The view"
+    },
+    {
+      "time": "3:35",
+      "title": "Read the value at runtime"
+    },
+    {
+      "time": "4:16",
+      "title": "Migrate Secrets"
+    },
+    {
+      "time": "5:03",
+      "title": "Beyond site settings"
+    },
+    {
+      "time": "5:23",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -49,5 +90,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Secrets"
-  }
+  },
+  "length": "5:38"
 }
