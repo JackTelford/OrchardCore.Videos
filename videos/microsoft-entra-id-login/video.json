@@ -23,7 +23,48 @@
     "Orchard Core",
     "External Authentication"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "How the sign-in works"
+    },
+    {
+      "time": "0:43",
+      "title": "Register the app"
+    },
+    {
+      "time": "1:37",
+      "title": "Who can sign in"
+    },
+    {
+      "time": "2:07",
+      "title": "Enable the feature"
+    },
+    {
+      "time": "2:34",
+      "title": "Configure the settings"
+    },
+    {
+      "time": "3:45",
+      "title": "The sign-in button"
+    },
+    {
+      "time": "4:18",
+      "title": "Matching the person to a user"
+    },
+    {
+      "time": "5:27",
+      "title": "Roles from groups"
+    },
+    {
+      "time": "6:01",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -50,5 +91,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Microsoft.Authentication.AzureAD"
-  }
+  },
+  "length": "6:19"
 }
