@@ -21,7 +21,40 @@
     "Orchard Core",
     "External Authentication"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "How it works"
+    },
+    {
+      "time": "1:08",
+      "title": "Enable a provider"
+    },
+    {
+      "time": "2:02",
+      "title": "The login page"
+    },
+    {
+      "time": "2:39",
+      "title": "Registration settings"
+    },
+    {
+      "time": "3:42",
+      "title": "First sign-in"
+    },
+    {
+      "time": "4:22",
+      "title": "Login settings"
+    },
+    {
+      "time": "5:12",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
