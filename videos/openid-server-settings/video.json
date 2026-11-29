@@ -22,7 +22,44 @@
     "Orchard Core",
     "OpenID Connect"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:18",
+      "title": "How the server is organized"
+    },
+    {
+      "time": "0:59",
+      "title": "Enable the server"
+    },
+    {
+      "time": "1:35",
+      "title": "Endpoints"
+    },
+    {
+      "time": "2:56",
+      "title": "Flows"
+    },
+    {
+      "time": "4:14",
+      "title": "Requirements for every application"
+    },
+    {
+      "time": "4:54",
+      "title": "Keys and token options"
+    },
+    {
+      "time": "6:23",
+      "title": "Save the settings"
+    },
+    {
+      "time": "6:47",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
