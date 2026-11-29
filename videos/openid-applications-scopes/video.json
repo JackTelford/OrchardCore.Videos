@@ -24,7 +24,36 @@
     "Orchard Core",
     "OpenID Connect"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Applications and scopes"
+    },
+    {
+      "time": "1:01",
+      "title": "Register a confidential application"
+    },
+    {
+      "time": "2:23",
+      "title": "Register a public application"
+    },
+    {
+      "time": "3:57",
+      "title": "Manage applications"
+    },
+    {
+      "time": "4:39",
+      "title": "Scopes"
+    },
+    {
+      "time": "5:56",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
