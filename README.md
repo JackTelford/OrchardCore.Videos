@@ -158,7 +158,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Media Uploads: Slugified Names, Resumable Uploads and Live Updates](videos/media-uploads) | 5:50 | [https://youtu.be/GPew_nIP47o](https://youtu.be/GPew_nIP47o) | OrchardCMS/OrchardCore |
 | [Menu Items: Links, Content Items, HTML and Permissions](videos/menus-item-types) | 4:51 | [https://youtu.be/1JPj2SdNV0c](https://youtu.be/1JPj2SdNV0c) | OrchardCMS/OrchardCore |
 | [Menus: Build the Navigation of Your Site](videos/menus-overview) | 5:02 | [https://youtu.be/cXMmkEd_-SA](https://youtu.be/cXMmkEd_-SA) | OrchardCMS/OrchardCore |
-| [Meta Login: Let Users Sign In With Facebook](videos/meta-login) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Meta Login: Let Users Sign In With Facebook](videos/meta-login) | 4:46 | [https://youtu.be/BDSxWTUElDI](https://youtu.be/BDSxWTUElDI) | OrchardCMS/OrchardCore |
 | [Meta Pixel: Track Conversions From Meta Ads](videos/meta-pixel) | 4:05 | [https://youtu.be/EWn1usAXo-U](https://youtu.be/EWn1usAXo-U) | OrchardCMS/OrchardCore |
 | [Meta Social Plugins: Like, Share and Comments Widgets](videos/meta-social-plugins) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Microsoft Account: Sign In With Personal Microsoft Accounts](videos/microsoft-account-login) | 3:52 | [https://youtu.be/0BsXC43cXJ0](https://youtu.be/0BsXC43cXJ0) | OrchardCMS/OrchardCore |
