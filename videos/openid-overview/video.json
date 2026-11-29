@@ -24,7 +24,36 @@
     "Orchard Core",
     "OpenID Connect"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why an identity provider"
+    },
+    {
+      "time": "1:00",
+      "title": "How a sign-in works"
+    },
+    {
+      "time": "2:03",
+      "title": "The features"
+    },
+    {
+      "time": "3:13",
+      "title": "Enabling the server"
+    },
+    {
+      "time": "3:52",
+      "title": "The admin pages"
+    },
+    {
+      "time": "5:18",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
