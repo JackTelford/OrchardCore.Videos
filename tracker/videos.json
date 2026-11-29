@@ -4229,7 +4229,7 @@
     "docs": [
       "src/docs/reference/modules/Google/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 3.9,
     "words": 579,
     "contentCommit": "",
@@ -4237,9 +4237,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/415",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "google-login/v1",
+    "youtubeId": "lWP48Su6cP4",
+    "publishedOn": "2026-11-29",
     "notes": "External service: show the settings with fake ids; stop at the redirect."
   },
   {

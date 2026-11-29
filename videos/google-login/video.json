@@ -73,5 +73,10 @@
     "pullRequest": null,
     "feature": "OrchardCore.Google.GoogleAuthentication"
   },
-  "length": "4:15"
+  "length": "4:15",
+  "youtube": {
+    "id": "lWP48Su6cP4",
+    "url": "https://youtu.be/lWP48Su6cP4",
+    "version": "v1"
+  }
 }
