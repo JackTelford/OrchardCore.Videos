@@ -83,5 +83,10 @@
     "pullRequest": null,
     "feature": "OrchardCore.Twitter.Signin"
   },
-  "length": "5:20"
+  "length": "5:20",
+  "youtube": {
+    "id": "qKNr76AGAiM",
+    "url": "https://youtu.be/qKNr76AGAiM",
+    "version": "v1"
+  }
 }

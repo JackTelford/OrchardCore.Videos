@@ -271,7 +271,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Workflows and the Database Session: Commit, Fork and Join](videos/workflows-session-activities) | 4:59 | [https://youtu.be/qGmjXRYENVI](https://youtu.be/qGmjXRYENVI) | OrchardCMS/OrchardCore |
 | [Timer Workflows: Run Tasks on a Schedule](videos/workflows-timers) | 4:07 | [https://youtu.be/afsRRLc6MW0](https://youtu.be/afsRRLc6MW0) | OrchardCMS/OrchardCore |
 | [Workflows: React to Registrations, Sign-Ins and Role Changes](videos/workflows-user-events) | 5:10 | [https://youtu.be/5OSh78XTbI4](https://youtu.be/5OSh78XTbI4) | OrchardCMS/OrchardCore |
-| [X (Twitter): Sign In With X and Post From Workflows](videos/x-twitter-integration) |  | not uploaded | OrchardCMS/OrchardCore |
+| [X (Twitter): Sign In With X and Post From Workflows](videos/x-twitter-integration) | 5:20 | [https://youtu.be/qKNr76AGAiM](https://youtu.be/qKNr76AGAiM) | OrchardCMS/OrchardCore |
 | [XML-RPC: Publish From Desktop Blogging Clients](videos/xml-rpc-remote-publishing) |  | not uploaded | OrchardCMS/OrchardCore |
 | [YesSql Indexes: Query Your Own Documents](videos/yessql-indexes) |  | not uploaded | OrchardCMS/OrchardCore |
 <!-- videos:end -->
