@@ -3965,14 +3965,14 @@
     "docs": [
       "src/docs/reference/modules/Secrets/README.md"
     ],
-    "status": "content-ready",
+    "status": "in-review",
     "estimatedMinutes": 5.9,
     "words": 881,
     "contentCommit": "",
-    "recordedBy": "",
-    "recordedOn": "",
+    "recordedBy": "wipke",
+    "recordedOn": "2026-11-17",
     "reviewedBy": "",
-    "pullRequest": "",
+    "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/407",
     "release": "",
     "youtubeId": "",
     "publishedOn": "",

@@ -24,7 +24,52 @@
     "Orchard Core",
     "Secrets"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why keep secrets together"
+    },
+    {
+      "time": "0:48",
+      "title": "Turn on the Secrets feature"
+    },
+    {
+      "time": "1:18",
+      "title": "Create a text secret"
+    },
+    {
+      "time": "2:22",
+      "title": "RSA keys and certificates"
+    },
+    {
+      "time": "3:08",
+      "title": "Review your secrets"
+    },
+    {
+      "time": "3:58",
+      "title": "Replace a value"
+    },
+    {
+      "time": "4:23",
+      "title": "Delete secrets"
+    },
+    {
+      "time": "4:47",
+      "title": "Use a secret in settings"
+    },
+    {
+      "time": "5:59",
+      "title": "Access to secrets"
+    },
+    {
+      "time": "6:32",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -46,5 +91,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Secrets"
-  }
+  },
+  "length": "6:44"
 }
