@@ -4043,14 +4043,14 @@
     "docs": [
       "src/docs/reference/modules/Secrets/README.md"
     ],
-    "status": "recorded",
+    "status": "in-review",
     "estimatedMinutes": 5.3,
     "words": 790,
     "contentCommit": "",
     "recordedBy": "wipke",
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
-    "pullRequest": "",
+    "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/408",
     "release": "",
     "youtubeId": "",
     "publishedOn": "",
