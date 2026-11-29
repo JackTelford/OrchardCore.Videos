@@ -202,7 +202,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Site Search Settings: Index, Fields and Results Page](videos/search-settings) | 4:13 | [https://youtu.be/d3WzdaAHEw0](https://youtu.be/d3WzdaAHEw0) | OrchardCMS/OrchardCore |
 | [Secrets in Azure Key Vault](videos/secrets-azure-key-vault) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Secrets in Your Module: Offer Secret Inputs in Your Settings](videos/secrets-in-your-module) |  | not uploaded | OrchardCMS/OrchardCore |
-| [Secrets: Store Passwords and API Keys Safely](videos/secrets-manage) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Secrets: Store Passwords and API Keys Safely](videos/secrets-manage) | 6:44 | [https://youtu.be/6e4X3KDbogs](https://youtu.be/6e4X3KDbogs) | OrchardCMS/OrchardCore |
 | [Secrets: Move Existing Credentials and Change Stores](videos/secrets-migrate-and-stores) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Secure Your Site: A Checklist for Administrators](videos/secure-your-site) | 7:17 | [https://youtu.be/PxKUWRXGKas](https://youtu.be/PxKUWRXGKas) | OrchardCMS/OrchardCore |
 | [CORS: Allow Other Sites to Call Your APIs](videos/security-cors) | 4:51 | [https://youtu.be/jkep9BfFLXM](https://youtu.be/jkep9BfFLXM) | OrchardCMS/OrchardCore |
