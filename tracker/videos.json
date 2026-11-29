@@ -3939,14 +3939,14 @@
     "docs": [
       "src/docs/reference/modules/Sanitizer/README.md"
     ],
-    "status": "content-ready",
+    "status": "in-review",
     "estimatedMinutes": 3.9,
     "words": 586,
     "contentCommit": "",
-    "recordedBy": "",
-    "recordedOn": "",
+    "recordedBy": "wipke",
+    "recordedOn": "2026-11-17",
     "reviewedBy": "",
-    "pullRequest": "",
+    "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/406",
     "release": "",
     "youtubeId": "",
     "publishedOn": "",
