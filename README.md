@@ -172,7 +172,7 @@ to make a video again, or to change how it appears on YouTube.
 | [OpenID Connect Applications and Scopes](videos/openid-applications-scopes) |  | not uploaded | OrchardCMS/OrchardCore |
 | [OpenID Connect Client: Sign In With Another Identity Provider](videos/openid-client) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Call the Orchard Core API With Client Credentials](videos/openid-client-credentials-api) |  | not uploaded | OrchardCMS/OrchardCore |
-| [OpenID Connect: Orchard Core as an Identity Provider](videos/openid-overview) |  | not uploaded | OrchardCMS/OrchardCore |
+| [OpenID Connect: Orchard Core as an Identity Provider](videos/openid-overview) | 5:35 | [https://youtu.be/2LfHIp_oek4](https://youtu.be/2LfHIp_oek4) | OrchardCMS/OrchardCore |
 | [OpenID Connect Signing and Encryption Keys as Secrets](videos/openid-secrets) |  | not uploaded | OrchardCMS/OrchardCore |
 | [OpenID Connect Server: Flows, Endpoints and Keys](videos/openid-server-settings) |  | not uploaded | OrchardCMS/OrchardCore |
 | [OpenID Connect Token Validation: Protect Your APIs](videos/openid-token-validation) |  | not uploaded | OrchardCMS/OrchardCore |
