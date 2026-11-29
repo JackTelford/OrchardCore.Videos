@@ -4069,7 +4069,7 @@
     "docs": [
       "src/docs/reference/modules/AuditTrail/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 5.1,
     "words": 771,
     "contentCommit": "",
@@ -4077,9 +4077,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/409",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "audit-trail-overview/v1",
+    "youtubeId": "oQmcZt6AfPo",
+    "publishedOn": "2026-11-29",
     "notes": ""
   },
   {

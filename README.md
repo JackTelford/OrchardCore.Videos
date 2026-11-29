@@ -26,7 +26,7 @@ to make a video again, or to change how it appears on YouTube.
 | [The Admin: Find Your Way Around Orchard Core](videos/admin-tour) | 5:08 | [https://youtu.be/hQPLynQAPeY](https://youtu.be/hQPLynQAPeY) | OrchardCMS/OrchardCore |
 | [AI Quick Start: Build Orchard Core Sites With a Coding Agent](videos/ai-quick-start) | 6:31 | [https://youtu.be/9Q2x-Q2Gg0k](https://youtu.be/9Q2x-Q2Gg0k) | OrchardCMS/OrchardCore |
 | [Alias Part: Give Content Items a Stable Name](videos/alias-part) | 4:31 | [https://youtu.be/JrAnXKPkCxg](https://youtu.be/JrAnXKPkCxg) | OrchardCMS/OrchardCore |
-| [Audit Trail: See Who Changed What and When](videos/audit-trail-overview) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Audit Trail: See Who Changed What and When](videos/audit-trail-overview) | 5:24 | [https://youtu.be/oQmcZt6AfPo](https://youtu.be/oQmcZt6AfPo) | OrchardCMS/OrchardCore |
 | [Audit Trail: Compare and Restore Content Versions](videos/audit-trail-restore-content) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Audit Trail Settings: Events, Retention and User Events](videos/audit-trail-settings) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Auto Setup: Install Sites Without the Setup Screen](videos/auto-setup) | 5:40 | [https://youtu.be/kewT2I9Nwdk](https://youtu.be/kewT2I9Nwdk) | OrchardCMS/OrchardCore |
