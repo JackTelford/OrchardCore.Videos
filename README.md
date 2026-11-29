@@ -161,7 +161,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Meta Login: Let Users Sign In With Facebook](videos/meta-login) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Meta Pixel: Track Conversions From Meta Ads](videos/meta-pixel) | 4:05 | [https://youtu.be/EWn1usAXo-U](https://youtu.be/EWn1usAXo-U) | OrchardCMS/OrchardCore |
 | [Meta Social Plugins: Like, Share and Comments Widgets](videos/meta-social-plugins) |  | not uploaded | OrchardCMS/OrchardCore |
-| [Microsoft Account: Sign In With Personal Microsoft Accounts](videos/microsoft-account-login) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Microsoft Account: Sign In With Personal Microsoft Accounts](videos/microsoft-account-login) | 3:52 | [https://youtu.be/0BsXC43cXJ0](https://youtu.be/0BsXC43cXJ0) | OrchardCMS/OrchardCore |
 | [Microsoft Entra ID: Sign In With Work Accounts](videos/microsoft-entra-id-login) | 6:19 | [https://youtu.be/OXEUydnCudc](https://youtu.be/OXEUydnCudc) | OrchardCMS/OrchardCore |
 | [Mini Profiler: Find What Makes a Page Slow](videos/mini-profiler) |  | not uploaded | OrchardCMS/OrchardCore |
 | [A Modular ASP.NET Core MVC Application With Orchard Core](videos/modular-mvc-application) |  | not uploaded | OrchardCMS/OrchardCore |
