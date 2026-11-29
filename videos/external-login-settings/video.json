@@ -77,5 +77,10 @@
     "pullRequest": null,
     "feature": "OrchardCore.Users.ExternalAuthentication"
   },
-  "length": "5:26"
+  "length": "5:26",
+  "youtube": {
+    "id": "rdvzMqmB2g8",
+    "url": "https://youtu.be/rdvzMqmB2g8",
+    "version": "v1"
+  }
 }
