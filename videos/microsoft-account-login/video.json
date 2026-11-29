@@ -21,7 +21,36 @@
     "Orchard Core",
     "External Authentication"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "How Microsoft sign-in works"
+    },
+    {
+      "time": "0:58",
+      "title": "Enable the feature"
+    },
+    {
+      "time": "1:24",
+      "title": "Enter the settings"
+    },
+    {
+      "time": "2:27",
+      "title": "The login page"
+    },
+    {
+      "time": "2:51",
+      "title": "After Microsoft sends the visitor back"
+    },
+    {
+      "time": "3:39",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -43,5 +72,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Microsoft.Authentication.MicrosoftAccount"
-  }
+  },
+  "length": "3:52"
 }
