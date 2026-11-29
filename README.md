@@ -126,7 +126,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Health Checks: Let Your Host Know the Site Is Up](videos/health-checks) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Home Page: Choose What Your Site Shows First](videos/home-route) | 3:46 | [https://youtu.be/8Qm1voUuZW8](https://youtu.be/8Qm1voUuZW8) | OrchardCMS/OrchardCore |
 | [Html and Markdown: Write the Body of Your Content](videos/html-and-markdown-editors) | 5:10 | [https://youtu.be/3clJc4yscS0](https://youtu.be/3clJc4yscS0) | OrchardCMS/OrchardCore |
-| [HTML Sanitizer: Keep Unsafe Markup Out of Content](videos/html-sanitizer) |  | not uploaded | OrchardCMS/OrchardCore |
+| [HTML Sanitizer: Keep Unsafe Markup Out of Content](videos/html-sanitizer) | 4:26 | [https://youtu.be/6bJC0Vtr94s](https://youtu.be/6bJC0Vtr94s) | OrchardCMS/OrchardCore |
 | [Indexing in Code: Index Your Own Data and Fields](videos/indexing-developer) | 5:56 | [https://youtu.be/48Q3ElxZqAA](https://youtu.be/48Q3ElxZqAA) | OrchardCMS/OrchardCore |
 | [Indexes: Create, Rebuild and Reset Search Indexes](videos/indexing-indexes) | 5:46 | [https://youtu.be/GAAOSocJXcE](https://youtu.be/GAAOSocJXcE) | OrchardCMS/OrchardCore |
 | [Layers: Show Widgets on the Right Pages](videos/layers-zones) | 5:41 | [https://youtu.be/pTtKqJHzB8E](https://youtu.be/pTtKqJHzB8E) | OrchardCMS/OrchardCore |
