@@ -4282,14 +4282,14 @@
     "docs": [
       "src/docs/reference/modules/GitHub/README.md"
     ],
-    "status": "recorded",
+    "status": "in-review",
     "estimatedMinutes": 3.6,
     "words": 539,
     "contentCommit": "",
     "recordedBy": "wipke",
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
-    "pullRequest": "",
+    "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/417",
     "release": "",
     "youtubeId": "",
     "publishedOn": "",
