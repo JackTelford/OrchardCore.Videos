@@ -4069,14 +4069,14 @@
     "docs": [
       "src/docs/reference/modules/AuditTrail/README.md"
     ],
-    "status": "recorded",
+    "status": "in-review",
     "estimatedMinutes": 5.1,
     "words": 771,
     "contentCommit": "",
     "recordedBy": "wipke",
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
-    "pullRequest": "",
+    "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/409",
     "release": "",
     "youtubeId": "",
     "publishedOn": "",
