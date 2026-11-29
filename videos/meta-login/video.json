@@ -23,7 +23,40 @@
     "Orchard Core",
     "External Authentication"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:14",
+      "title": "What you need from Meta"
+    },
+    {
+      "time": "0:55",
+      "title": "Enable Meta Login"
+    },
+    {
+      "time": "1:30",
+      "title": "Meta app settings"
+    },
+    {
+      "time": "2:22",
+      "title": "Meta login settings"
+    },
+    {
+      "time": "3:04",
+      "title": "The login page"
+    },
+    {
+      "time": "3:35",
+      "title": "When Meta returns the visitor"
+    },
+    {
+      "time": "4:33",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -45,5 +78,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Facebook.Login"
-  }
+  },
+  "length": "4:46"
 }
