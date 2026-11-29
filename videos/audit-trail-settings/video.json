@@ -23,7 +23,36 @@
     "Orchard Core",
     "Audit Trail"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Where the settings are"
+    },
+    {
+      "time": "0:43",
+      "title": "Events and content types"
+    },
+    {
+      "time": "2:01",
+      "title": "Retention"
+    },
+    {
+      "time": "2:36",
+      "title": "User events"
+    },
+    {
+      "time": "4:01",
+      "title": "The result"
+    },
+    {
+      "time": "4:38",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation: Audit Trail",
@@ -50,5 +79,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.AuditTrail"
-  }
+  },
+  "length": "4:50"
 }
