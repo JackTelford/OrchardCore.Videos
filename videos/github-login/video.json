@@ -22,7 +22,40 @@
     "Orchard Core",
     "External Authentication"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:13",
+      "title": "How GitHub sign-in works"
+    },
+    {
+      "time": "0:40",
+      "title": "Register the app on GitHub"
+    },
+    {
+      "time": "1:05",
+      "title": "Enable GitHub Authentication"
+    },
+    {
+      "time": "1:38",
+      "title": "Enter the app's details"
+    },
+    {
+      "time": "2:33",
+      "title": "The login page"
+    },
+    {
+      "time": "2:59",
+      "title": "When GitHub returns the person"
+    },
+    {
+      "time": "3:42",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -44,5 +77,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.GitHub.Authentication"
-  }
+  },
+  "length": "3:53"
 }
