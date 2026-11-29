@@ -169,7 +169,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Navigation in Themes: Render Menus, Breadcrumbs and Pagers](videos/navigation-in-themes) | 5:55 | [https://youtu.be/AVmhUepSEgQ](https://youtu.be/AVmhUepSEgQ) | OrchardCMS/OrchardCore |
 | [Notifications: Keep Users Informed in the Admin, by Email and SMS](videos/notifications) |  | not uploaded | OrchardCMS/OrchardCore |
 | [OpenAPI: Document Your APIs With Swagger, ReDoc and Scalar](videos/openapi-docs) |  | not uploaded | OrchardCMS/OrchardCore |
-| [OpenID Connect Applications and Scopes](videos/openid-applications-scopes) |  | not uploaded | OrchardCMS/OrchardCore |
+| [OpenID Connect Applications and Scopes](videos/openid-applications-scopes) | 6:07 | [https://youtu.be/Pk4EjS09Atg](https://youtu.be/Pk4EjS09Atg) | OrchardCMS/OrchardCore |
 | [OpenID Connect Client: Sign In With Another Identity Provider](videos/openid-client) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Call the Orchard Core API With Client Credentials](videos/openid-client-credentials-api) |  | not uploaded | OrchardCMS/OrchardCore |
 | [OpenID Connect: Orchard Core as an Identity Provider](videos/openid-overview) | 5:35 | [https://youtu.be/2LfHIp_oek4](https://youtu.be/2LfHIp_oek4) | OrchardCMS/OrchardCore |
