@@ -22,7 +22,44 @@
     "Orchard Core",
     "Audit Trail"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "How versions are kept"
+    },
+    {
+      "time": "1:13",
+      "title": "Choose what to record"
+    },
+    {
+      "time": "1:40",
+      "title": "Find the history of an item"
+    },
+    {
+      "time": "2:05",
+      "title": "View an earlier version"
+    },
+    {
+      "time": "2:23",
+      "title": "Compare two versions"
+    },
+    {
+      "time": "3:01",
+      "title": "Restore an earlier version"
+    },
+    {
+      "time": "3:43",
+      "title": "Restore a deleted item"
+    },
+    {
+      "time": "4:28",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
