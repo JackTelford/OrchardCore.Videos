@@ -21,7 +21,36 @@
     "Orchard Core",
     "External Authentication"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:18",
+      "title": "How Google sign-in works"
+    },
+    {
+      "time": "1:07",
+      "title": "Enable the feature"
+    },
+    {
+      "time": "1:40",
+      "title": "Enter the credentials"
+    },
+    {
+      "time": "2:52",
+      "title": "The login page"
+    },
+    {
+      "time": "3:24",
+      "title": "Related settings"
+    },
+    {
+      "time": "3:59",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -43,5 +72,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Google.GoogleAuthentication"
-  }
+  },
+  "length": "4:15"
 }
