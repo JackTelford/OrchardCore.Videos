@@ -92,5 +92,10 @@
     "pullRequest": null,
     "feature": "OrchardCore.Microsoft.Authentication.AzureAD"
   },
-  "length": "6:19"
+  "length": "6:19",
+  "youtube": {
+    "id": "OXEUydnCudc",
+    "url": "https://youtu.be/OXEUydnCudc",
+    "version": "v1"
+  }
 }
