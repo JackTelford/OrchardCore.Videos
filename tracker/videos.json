@@ -4413,7 +4413,7 @@
     "docs": [
       "src/docs/reference/modules/OpenId/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 5.4,
     "words": 807,
     "contentCommit": "",
@@ -4421,9 +4421,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/422",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "openid-client/v1",
+    "youtubeId": "K1jIAxzrB3U",
+    "publishedOn": "2026-11-29",
     "notes": "Stand-in: a second local tenant acts as the OpenID Connect server."
   },
   {
