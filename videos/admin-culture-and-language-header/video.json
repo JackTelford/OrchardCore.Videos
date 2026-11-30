@@ -23,7 +23,36 @@
     "Orchard Core",
     "Localization"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Two features"
+    },
+    {
+      "time": "1:07",
+      "title": "Enable the features"
+    },
+    {
+      "time": "1:50",
+      "title": "Supported cultures"
+    },
+    {
+      "time": "2:22",
+      "title": "Choose the admin culture"
+    },
+    {
+      "time": "3:14",
+      "title": "The Content Language Header"
+    },
+    {
+      "time": "3:38",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -49,5 +78,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Localization.AdminCulturePicker"
-  }
+  },
+  "length": "3:50"
 }
