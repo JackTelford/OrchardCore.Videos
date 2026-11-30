@@ -188,7 +188,7 @@ to make a video again, or to change how it appears on YouTube.
 | [SQL Queries: Query Content Items With SQL](videos/queries-sql) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Razor Helpers and Tag Helpers for Orchard Core Themes](videos/razor-helpers) | 5:32 | [https://youtu.be/lN1GW9Wna_U](https://youtu.be/lN1GW9Wna_U) | OrchardCMS/OrchardCore |
 | [Write a Recipe Step](videos/recipe-step-create) |  | not uploaded | OrchardCMS/OrchardCore |
-| [Recipes: Set Up and Update Sites From a File](videos/recipes-overview) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Recipes: Set Up and Update Sites From a File](videos/recipes-overview) | 4:25 | [https://youtu.be/nBSha86Fk8c](https://youtu.be/nBSha86Fk8c) | OrchardCMS/OrchardCore |
 | [Write a Recipe: Steps, Variables and Content](videos/recipes-write) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Redis: Distributed Cache, Locks, Bus and Data Protection](videos/redis) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Resources: Declare and Include Scripts and Stylesheets](videos/resources-scripts-styles) | 6:03 | [https://youtu.be/Iy_tJVNDFRs](https://youtu.be/Iy_tJVNDFRs) | OrchardCMS/OrchardCore |
