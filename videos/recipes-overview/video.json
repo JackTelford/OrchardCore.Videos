@@ -21,7 +21,32 @@
     "Orchard Core",
     "Recipes"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "What a recipe is"
+    },
+    {
+      "time": "1:13",
+      "title": "Choose a recipe at setup"
+    },
+    {
+      "time": "1:45",
+      "title": "The Recipes page"
+    },
+    {
+      "time": "2:29",
+      "title": "Run a recipe"
+    },
+    {
+      "time": "3:36",
+      "title": "Who can run recipes"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -44,5 +69,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Recipes"
-  }
+  },
+  "length": "4:25"
 }
