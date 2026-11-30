@@ -54,7 +54,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Field Editors and Display Modes: One Field, Many Faces](videos/content-fields-editors) | 4:59 | [https://youtu.be/zujP0UIdETM](https://youtu.be/zujP0UIdETM) | OrchardCMS/OrchardCore |
 | [Content Fields: Links, Rich Text, Markdown and YouTube Videos](videos/content-fields-links-html-youtube) | 5:31 | [https://youtu.be/t495H9BAZVA](https://youtu.be/t495H9BAZVA) | OrchardCMS/OrchardCore |
 | [Content Fields: Text, Numbers, Dates and Yes or No](videos/content-fields-overview) | 6:27 | [https://youtu.be/mC1uIlK9bQs](https://youtu.be/mC1uIlK9bQs) | OrchardCMS/OrchardCore |
-| [Content Localization: Translate Your Content Items](videos/content-localization) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Content Localization: Translate Your Content Items](videos/content-localization) | 6:14 | [https://youtu.be/PwSZisXmZ18](https://youtu.be/PwSZisXmZ18) | OrchardCMS/OrchardCore |
 | [Write a Content Part With a Display Driver](videos/content-part-create) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Content Parts: Create Reusable Groups of Fields](videos/content-parts-reusable) | 4:36 | [https://youtu.be/W1Kl3Lekkvg](https://youtu.be/W1Kl3Lekkvg) | OrchardCMS/OrchardCore |
 | [Content Picker and User Picker Fields: Relate Content Items](videos/content-picker-fields) | 5:47 | [https://youtu.be/6a2SSz2Ky60](https://youtu.be/6a2SSz2Ky60) | OrchardCMS/OrchardCore |
