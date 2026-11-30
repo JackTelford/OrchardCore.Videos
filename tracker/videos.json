@@ -4712,7 +4712,7 @@
       "src/docs/reference/modules/Localize/javascript-localization.md",
       "src/docs/reference/modules/Localize/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 3.5,
     "words": 530,
     "contentCommit": "",
@@ -4720,9 +4720,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/433",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "localization-javascript/v1",
+    "youtubeId": "SpnB7HcfK2o",
+    "publishedOn": "2026-11-30",
     "notes": ""
   },
   {

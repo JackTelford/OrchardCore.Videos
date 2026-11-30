@@ -139,7 +139,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Lists: Group Content Items in a Container](videos/lists-overview) | 4:58 | [https://youtu.be/vkE32ZCRHXE](https://youtu.be/vkE32ZCRHXE) | OrchardCMS/OrchardCore |
 | [Cultures: Make Your Site Multilingual](videos/localization-cultures) | 4:47 | [https://youtu.be/P4hxFHWEy9I](https://youtu.be/P4hxFHWEy9I) | OrchardCMS/OrchardCore |
 | [Localize a Module: Strings, Plurals and Extraction](videos/localization-in-modules) | 6:34 | [https://youtu.be/Vm9EqEN3KBI](https://youtu.be/Vm9EqEN3KBI) | OrchardCMS/OrchardCore |
-| [JavaScript Localization: Translate Strings in Scripts](videos/localization-javascript) |  | not uploaded | OrchardCMS/OrchardCore |
+| [JavaScript Localization: Translate Strings in Scripts](videos/localization-javascript) | 3:55 | [https://youtu.be/SpnB7HcfK2o](https://youtu.be/SpnB7HcfK2o) | OrchardCMS/OrchardCore |
 | [Translate the UI: Install and Write PO Files](videos/localization-po-files) | 5:38 | [https://youtu.be/R6A3lFB5wyA](https://youtu.be/R6A3lFB5wyA) | OrchardCMS/OrchardCore |
 | [Logging: Configure NLog and Serilog](videos/logging) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Lucene Query Syntax: Write Precise Search Queries](videos/lucene-query-syntax) | 5:11 | [https://youtu.be/Q7wsGKFBbMw](https://youtu.be/Q7wsGKFBbMw) | OrchardCMS/OrchardCore |
