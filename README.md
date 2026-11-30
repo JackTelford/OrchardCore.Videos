@@ -171,7 +171,7 @@ to make a video again, or to change how it appears on YouTube.
 | [OpenAPI: Document Your APIs With Swagger, ReDoc and Scalar](videos/openapi-docs) |  | not uploaded | OrchardCMS/OrchardCore |
 | [OpenID Connect Applications and Scopes](videos/openid-applications-scopes) | 6:07 | [https://youtu.be/Pk4EjS09Atg](https://youtu.be/Pk4EjS09Atg) | OrchardCMS/OrchardCore |
 | [OpenID Connect Client: Sign In With Another Identity Provider](videos/openid-client) | 5:59 | [https://youtu.be/K1jIAxzrB3U](https://youtu.be/K1jIAxzrB3U) | OrchardCMS/OrchardCore |
-| [Call the Orchard Core API With Client Credentials](videos/openid-client-credentials-api) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Call the Orchard Core API With Client Credentials](videos/openid-client-credentials-api) | 6:05 | [https://youtu.be/zNSX-FCHeh4](https://youtu.be/zNSX-FCHeh4) | OrchardCMS/OrchardCore |
 | [OpenID Connect: Orchard Core as an Identity Provider](videos/openid-overview) | 5:35 | [https://youtu.be/2LfHIp_oek4](https://youtu.be/2LfHIp_oek4) | OrchardCMS/OrchardCore |
 | [OpenID Connect Signing and Encryption Keys as Secrets](videos/openid-secrets) | 4:19 | [https://youtu.be/-jL4PsIxIfk](https://youtu.be/-jL4PsIxIfk) | OrchardCMS/OrchardCore |
 | [OpenID Connect Server: Flows, Endpoints and Keys](videos/openid-server-settings) | 6:58 | [https://youtu.be/j2K9WDfZBNs](https://youtu.be/j2K9WDfZBNs) | OrchardCMS/OrchardCore |

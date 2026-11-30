@@ -4494,7 +4494,7 @@
       "src/docs/reference/modules/OpenId/README.md",
       "src/docs/reference/modules/Contents/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 5.6,
     "words": 835,
     "contentCommit": "",
@@ -4502,9 +4502,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/425",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "openid-client-credentials-api/v1",
+    "youtubeId": "zNSX-FCHeh4",
+    "publishedOn": "2026-11-30",
     "notes": ""
   },
   {
