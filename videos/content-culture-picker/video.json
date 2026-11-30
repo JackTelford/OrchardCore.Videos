@@ -22,7 +22,40 @@
     "Orchard Core",
     "Localization"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "How the picker works"
+    },
+    {
+      "time": "0:58",
+      "title": "Enable the picker"
+    },
+    {
+      "time": "1:31",
+      "title": "Switch languages"
+    },
+    {
+      "time": "2:16",
+      "title": "A page without a translation"
+    },
+    {
+      "time": "2:37",
+      "title": "Homepage redirect"
+    },
+    {
+      "time": "3:17",
+      "title": "The language cookie"
+    },
+    {
+      "time": "4:05",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -44,5 +77,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.ContentLocalization.ContentCulturePicker"
-  }
+  },
+  "length": "4:16"
 }
