@@ -91,6 +91,7 @@
   "youtube": {
     "id": "PwSZisXmZ18",
     "url": "https://youtu.be/PwSZisXmZ18",
-    "version": "v1"
+    "version": "v1",
+    "thumbnailPending": true
   }
 }
