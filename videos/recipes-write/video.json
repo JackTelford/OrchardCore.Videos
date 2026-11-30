@@ -20,7 +20,44 @@
     "Orchard Core",
     "Recipes"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "What a recipe is"
+    },
+    {
+      "time": "1:03",
+      "title": "The recipe header"
+    },
+    {
+      "time": "1:50",
+      "title": "Scripts and variables"
+    },
+    {
+      "time": "3:00",
+      "title": "Features, themes and settings"
+    },
+    {
+      "time": "3:45",
+      "title": "Content types and content"
+    },
+    {
+      "time": "4:55",
+      "title": "Run the recipe"
+    },
+    {
+      "time": "5:39",
+      "title": "More steps and reuse"
+    },
+    {
+      "time": "6:49",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -42,5 +79,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Recipes"
-  }
+  },
+  "length": "7:05"
 }
