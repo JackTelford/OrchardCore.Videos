@@ -137,7 +137,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Lists in Templates: Liquid Filters for Containers and Their Items](videos/lists-in-templates) | 4:17 | [https://youtu.be/IXGsED-FvrA](https://youtu.be/IXGsED-FvrA) | OrchardCMS/OrchardCore |
 | [Lists: Ordering, Paging and Contained Types](videos/lists-ordering-paging) | 4:25 | [https://youtu.be/qOUnxBy9_Tw](https://youtu.be/qOUnxBy9_Tw) | OrchardCMS/OrchardCore |
 | [Lists: Group Content Items in a Container](videos/lists-overview) | 4:58 | [https://youtu.be/vkE32ZCRHXE](https://youtu.be/vkE32ZCRHXE) | OrchardCMS/OrchardCore |
-| [Cultures: Make Your Site Multilingual](videos/localization-cultures) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Cultures: Make Your Site Multilingual](videos/localization-cultures) | 4:47 | [https://youtu.be/P4hxFHWEy9I](https://youtu.be/P4hxFHWEy9I) | OrchardCMS/OrchardCore |
 | [Localize a Module: Strings, Plurals and Extraction](videos/localization-in-modules) |  | not uploaded | OrchardCMS/OrchardCore |
 | [JavaScript Localization: Translate Strings in Scripts](videos/localization-javascript) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Translate the UI: Install and Write PO Files](videos/localization-po-files) |  | not uploaded | OrchardCMS/OrchardCore |
