@@ -22,7 +22,40 @@
     "Orchard Core",
     "Deployment"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:13",
+      "title": "What a plan is"
+    },
+    {
+      "time": "0:41",
+      "title": "Create a plan"
+    },
+    {
+      "time": "1:09",
+      "title": "Add steps"
+    },
+    {
+      "time": "2:18",
+      "title": "Order the steps"
+    },
+    {
+      "time": "2:58",
+      "title": "General-purpose steps"
+    },
+    {
+      "time": "3:51",
+      "title": "Execute a plan"
+    },
+    {
+      "time": "4:48",
+      "title": "Manage plans"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -44,5 +77,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Deployment"
-  }
+  },
+  "length": "5:33"
 }
