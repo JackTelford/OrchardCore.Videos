@@ -24,7 +24,40 @@
     "Orchard Core",
     "OpenID Connect"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "How an API checks a token"
+    },
+    {
+      "time": "0:59",
+      "title": "Who issues the tokens"
+    },
+    {
+      "time": "2:04",
+      "title": "Enable the feature"
+    },
+    {
+      "time": "2:38",
+      "title": "Configure the validation"
+    },
+    {
+      "time": "3:51",
+      "title": "Protect your own endpoint"
+    },
+    {
+      "time": "4:31",
+      "title": "Set it from a recipe"
+    },
+    {
+      "time": "5:00",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "OpenID Connect documentation",
@@ -46,5 +79,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.OpenId.Validation"
-  }
+  },
+  "length": "5:15"
 }
