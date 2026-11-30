@@ -301,6 +301,8 @@ def check_video(slug: str, folder: Path, entry: dict | None, report: Report, sou
             for pattern, name in BANNED:
                 if pattern.search(video["description"]):
                     report.error(slug, f'the description uses "{name}"')
+            if "<" in video["description"] or ">" in video["description"]:
+                report.error(slug, 'the description has "<" or ">", which YouTube refuses')
         links = video["links"] if isinstance(video["links"], list) else []
         if not any(isinstance(link, dict) and str(link.get("url", "")).startswith(DOCS_HOST) for link in links):
             report.error(slug, f"video.json has no link to {DOCS_HOST}")
