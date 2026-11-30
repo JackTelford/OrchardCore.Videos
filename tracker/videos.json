@@ -4465,14 +4465,14 @@
     "docs": [
       "src/docs/reference/modules/OpenId/README.md"
     ],
-    "status": "recorded",
+    "status": "in-review",
     "estimatedMinutes": 3.8,
     "words": 567,
     "contentCommit": "",
     "recordedBy": "wipke",
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
-    "pullRequest": "",
+    "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/424",
     "release": "",
     "youtubeId": "",
     "publishedOn": "",
