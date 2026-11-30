@@ -23,7 +23,48 @@
     "Orchard Core",
     "Localization"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:21",
+      "title": "Why dynamic translations"
+    },
+    {
+      "time": "1:07",
+      "title": "Enable the feature"
+    },
+    {
+      "time": "1:40",
+      "title": "The translation editor"
+    },
+    {
+      "time": "2:26",
+      "title": "Translate strings"
+    },
+    {
+      "time": "3:15",
+      "title": "See the translations"
+    },
+    {
+      "time": "4:04",
+      "title": "Track progress"
+    },
+    {
+      "time": "4:37",
+      "title": "Who can translate"
+    },
+    {
+      "time": "5:10",
+      "title": "Move translations"
+    },
+    {
+      "time": "5:27",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -45,5 +86,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.DataLocalization"
-  }
+  },
+  "length": "5:39"
 }
