@@ -4792,7 +4792,7 @@
     "docs": [
       "src/docs/reference/modules/Deployment/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 4.4,
     "words": 662,
     "contentCommit": "",
@@ -4800,9 +4800,9 @@
     "recordedOn": "2026-11-16",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/437",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "deployment-overview/v1",
+    "youtubeId": "FdvZOOeoi9A",
+    "publishedOn": "2026-11-30",
     "notes": ""
   },
   {
