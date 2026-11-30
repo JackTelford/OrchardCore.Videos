@@ -90,6 +90,8 @@ embeds it) can watch an unlisted video, but it doesn't show on the channel or in
 - **Brief errors**: YouTube sometimes answers 409 or 5xx for a moment, for example when a video is added to a playlist
   that was just created. The tool tries such a call again a few times. If a publish still fails after the upload, record
   the id in `video.json` as above: the metadata workflow then adds the video to the playlists it is missing from.
+  When YouTube refuses the thumbnail, the publish sets `"thumbnailPending": true` in the video's `youtube` block; the
+  next metadata update of that video tries again. Remove the flag once its log says the thumbnail is set.
 - **Not in the API**: end screens, cards, monetization and pinning a comment are set in YouTube Studio.
 - **Custom thumbnails** need a channel with phone verification or channel history; the tool reports when YouTube
   refuses one.

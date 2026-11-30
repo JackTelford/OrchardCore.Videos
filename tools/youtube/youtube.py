@@ -11,7 +11,8 @@ Commands:
   python tools/youtube/youtube.py publish <slug> --file <mp4>  upload with metadata, captions, thumbnail, playlists
          [--version vN] [--captions <srt>] [--thumbnail <jpg>] [--privacy private|unlisted|public] [--keep-previous]
   python tools/youtube/youtube.py update <slug>... | --all     push video.json's title, description, tags to YouTube,
-                                                               and add the video to the playlists it is missing from
+                                                               add the video to the playlists it is missing from, and
+                                                               set its thumbnail when youtube.thumbnailPending is true
   python tools/youtube/youtube.py chapters <slug> --build <dir> compute chapter times from an assembled build
   python tools/youtube/youtube.py description <slug>           print the description exactly as YouTube gets it
   python tools/youtube/youtube.py docs-embed <slug> --docs <dir> write the YouTube id into the docs pages that embed it
@@ -220,6 +221,19 @@ def execute(request, tries=5):
             time.sleep(10 * attempt)
 
 
+def set_thumbnail(youtube, video_id, thumbnail):
+    """Sets a video's custom thumbnail, and says whether YouTube took it."""
+    from googleapiclient.http import MediaFileUpload
+
+    try:
+        youtube.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(thumbnail)).execute()
+        print(f"  thumbnail: {Path(thumbnail).name}")
+        return True
+    except Exception as error:  # Custom thumbnails need a channel that is allowed to use them.
+        print(f"  thumbnail not set: {error}")
+        return False
+
+
 def add_to_playlists(youtube, video_id, titles, check=False):
     """Adds a video to the playlists of video.json. With check, the playlists that already hold it are skipped: YouTube
     accepts the same video twice in a playlist."""
@@ -299,12 +313,7 @@ def cmd_publish(args):
         ).execute()
         print(f"  captions: {Path(captions).name}")
 
-    if thumbnail:
-        try:
-            youtube.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(thumbnail)).execute()
-            print(f"  thumbnail: {Path(thumbnail).name}")
-        except Exception as error:  # Custom thumbnails need a channel that is allowed to use them.
-            print(f"  thumbnail not set: {error}")
+    thumbnail_set = bool(thumbnail) and set_thumbnail(youtube, video_id, thumbnail)
 
     add_to_playlists(youtube, video_id, video.get("playlists", []))
 
@@ -321,6 +330,10 @@ def cmd_publish(args):
             print(f'  previous version {previous["id"]} is now unlisted')
 
     video["youtube"] = {"id": video_id, "url": url, "version": version}
+
+    # YouTube sometimes refuses a thumbnail once (403 forbidden): `update` tries again while this is set.
+    if thumbnail and not thumbnail_set:
+        video["youtube"]["thumbnailPending"] = True
 
     if history:
         video["youtube"]["history"] = history
@@ -382,6 +395,10 @@ def cmd_update(args):
         print(f"{slug}: updated https://youtu.be/{video_id}")
         # A publish that failed after the upload can leave the video out of its playlists.
         add_to_playlists(youtube, video_id, video.get("playlists", []), check=True)
+
+        thumbnail = default_file(slug, "thumbnail.jpg")
+        if video["youtube"].get("thumbnailPending") and thumbnail and set_thumbnail(youtube, video_id, thumbnail):
+            print('  the thumbnail is set: remove "thumbnailPending" from video.json')
 
 
 def cmd_chapters(args):
