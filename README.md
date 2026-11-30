@@ -16,7 +16,7 @@ to make a video again, or to change how it appears on YouTube.
 <!-- videos:start -->
 | Video | Length | YouTube | Source |
 | --- | --- | --- | --- |
-| [Admin Culture Picker and the Content-Language Header](videos/admin-culture-and-language-header) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Admin Culture Picker and the Content-Language Header](videos/admin-culture-and-language-header) | 3:50 | [https://youtu.be/lipnVuOQ3yM](https://youtu.be/lipnVuOQ3yM) | OrchardCMS/OrchardCore |
 | [Admin Dashboard: Build a Start Page for Your Editors](videos/admin-dashboard) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Add Admin Menu Entries to Your Module](videos/admin-menu-add) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Admin Menus: Add Your Own Links to the Admin Navigation](videos/admin-menus-custom) | 5:23 | [https://youtu.be/YEWzj98xntI](https://youtu.be/YEWzj98xntI) | OrchardCMS/OrchardCore |

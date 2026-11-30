@@ -4602,7 +4602,7 @@
     "docs": [
       "src/docs/reference/modules/Localize/javascript-localization.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 3.7,
     "words": 559,
     "contentCommit": "",
@@ -4610,9 +4610,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/429",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "admin-culture-and-language-header/v1",
+    "youtubeId": "lipnVuOQ3yM",
+    "publishedOn": "2026-11-30",
     "notes": ""
   },
   {
