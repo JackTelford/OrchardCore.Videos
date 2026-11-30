@@ -72,7 +72,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Module Metadata in Your Project File](videos/csproj-module-metadata) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Custom Settings: Turn a Content Type Into Site Settings](videos/custom-settings) | 4:39 | [https://youtu.be/f0x_gSmC4JA](https://youtu.be/f0x_gSmC4JA) | OrchardCMS/OrchardCore |
 | [Data in Orchard Core: Databases, YesSql and Documents](videos/data-and-yessql) |  | not uploaded | OrchardCMS/OrchardCore |
-| [Dynamic Translations: Translate Type Names and Other Site Data](videos/data-localization) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Dynamic Translations: Translate Type Names and Other Site Data](videos/data-localization) | 5:39 | [https://youtu.be/E3XMB-lN80Q](https://youtu.be/E3XMB-lN80Q) | OrchardCMS/OrchardCore |
 | [Data Migrations: Create and Update Your Module's Data](videos/data-migrations) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Data Pipelines: Deliver Files by Link, Email, FTP and SFTP](videos/data-pipelines-destinations) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Data Pipelines: Export Content Items to a CSV File](videos/data-pipelines-export-csv) |  | not uploaded | OrchardCMS/OrchardCore |
