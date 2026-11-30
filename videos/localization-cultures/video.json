@@ -22,7 +22,36 @@
     "Orchard Core",
     "Localization"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "What a culture is"
+    },
+    {
+      "time": "0:47",
+      "title": "Enable the Localization feature"
+    },
+    {
+      "time": "1:23",
+      "title": "Choose the supported cultures"
+    },
+    {
+      "time": "3:03",
+      "title": "See a culture at work"
+    },
+    {
+      "time": "3:52",
+      "title": "What builds on the list"
+    },
+    {
+      "time": "4:36",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation: Localization module",
@@ -54,5 +83,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Localization"
-  }
+  },
+  "length": "4:47"
 }
