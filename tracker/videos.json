@@ -4575,14 +4575,14 @@
     "docs": [
       "src/docs/reference/modules/ContentLocalization/README.md"
     ],
-    "status": "recorded",
+    "status": "in-review",
     "estimatedMinutes": 4.0,
     "words": 600,
     "contentCommit": "",
     "recordedBy": "wipke",
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
-    "pullRequest": "",
+    "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/428",
     "release": "",
     "youtubeId": "",
     "publishedOn": "",
