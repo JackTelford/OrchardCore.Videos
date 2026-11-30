@@ -173,7 +173,7 @@ to make a video again, or to change how it appears on YouTube.
 | [OpenID Connect Client: Sign In With Another Identity Provider](videos/openid-client) | 5:59 | [https://youtu.be/K1jIAxzrB3U](https://youtu.be/K1jIAxzrB3U) | OrchardCMS/OrchardCore |
 | [Call the Orchard Core API With Client Credentials](videos/openid-client-credentials-api) |  | not uploaded | OrchardCMS/OrchardCore |
 | [OpenID Connect: Orchard Core as an Identity Provider](videos/openid-overview) | 5:35 | [https://youtu.be/2LfHIp_oek4](https://youtu.be/2LfHIp_oek4) | OrchardCMS/OrchardCore |
-| [OpenID Connect Signing and Encryption Keys as Secrets](videos/openid-secrets) |  | not uploaded | OrchardCMS/OrchardCore |
+| [OpenID Connect Signing and Encryption Keys as Secrets](videos/openid-secrets) | 4:19 | [https://youtu.be/-jL4PsIxIfk](https://youtu.be/-jL4PsIxIfk) | OrchardCMS/OrchardCore |
 | [OpenID Connect Server: Flows, Endpoints and Keys](videos/openid-server-settings) | 6:58 | [https://youtu.be/j2K9WDfZBNs](https://youtu.be/j2K9WDfZBNs) | OrchardCMS/OrchardCore |
 | [OpenID Connect Token Validation: Protect Your APIs](videos/openid-token-validation) | 5:15 | [https://youtu.be/7FoqN91h4fE](https://youtu.be/7FoqN91h4fE) | OrchardCMS/OrchardCore |
 | [OpenTelemetry: Traces, Metrics and Logs for Each Tenant](videos/opentelemetry) |  | not uploaded | OrchardCMS/OrchardCore |

@@ -78,5 +78,10 @@
     "pullRequest": null,
     "feature": "OrchardCore.OpenId.Secrets"
   },
-  "length": "4:19"
+  "length": "4:19",
+  "youtube": {
+    "id": "-jL4PsIxIfk",
+    "url": "https://youtu.be/-jL4PsIxIfk",
+    "version": "v1"
+  }
 }

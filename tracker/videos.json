@@ -4465,7 +4465,7 @@
     "docs": [
       "src/docs/reference/modules/OpenId/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 3.8,
     "words": 567,
     "contentCommit": "",
@@ -4473,9 +4473,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/424",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "openid-secrets/v1",
+    "youtubeId": "-jL4PsIxIfk",
+    "publishedOn": "2026-11-30",
     "notes": "2026-11-12 content-ready: Before recording, answer question 1 of OPEN-QUESTIONS.md on a running site (does an RSA Key secret made in the admin work as the signing key?)"
   },
   {
