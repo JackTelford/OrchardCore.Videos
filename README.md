@@ -87,7 +87,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Export Content From the List: Download, Add to Plan, Send](videos/deployment-content-actions) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Import: Package and JSON Import](videos/deployment-import) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Deployment: Move Configuration and Content Between Sites](videos/deployment-overview) | 4:37 | [https://youtu.be/FdvZOOeoi9A](https://youtu.be/FdvZOOeoi9A) | OrchardCMS/OrchardCore |
-| [Deployment Plans: Choose What to Export](videos/deployment-plans) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Deployment Plans: Choose What to Export](videos/deployment-plans) | 5:33 | [https://youtu.be/IdScRa614tg](https://youtu.be/IdScRa614tg) | OrchardCMS/OrchardCore |
 | [Remote Deployment: Send a Plan Straight to Another Site](videos/deployment-remote) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Write a Deployment Step](videos/deployment-step-create) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Development Tools: Preview Packages and Local NuGet Feeds](videos/development-tools) | 4:47 | [https://youtu.be/wUvs6BXgksc](https://youtu.be/wUvs6BXgksc) | OrchardCMS/OrchardCore |
