@@ -23,7 +23,36 @@
     "Orchard Core",
     "Deployment"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why deployment"
+    },
+    {
+      "time": "0:57",
+      "title": "Find the module"
+    },
+    {
+      "time": "1:32",
+      "title": "Build and run a plan"
+    },
+    {
+      "time": "3:01",
+      "title": "Import the package"
+    },
+    {
+      "time": "3:43",
+      "title": "Permissions"
+    },
+    {
+      "time": "4:21",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -45,5 +74,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Deployment"
-  }
+  },
+  "length": "4:37"
 }
