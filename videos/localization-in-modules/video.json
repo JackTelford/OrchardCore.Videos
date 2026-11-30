@@ -23,7 +23,44 @@
     "Orchard Core",
     "Localization"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:18",
+      "title": "How module strings are translated"
+    },
+    {
+      "time": "0:48",
+      "title": "Localizers"
+    },
+    {
+      "time": "1:22",
+      "title": "Contexts"
+    },
+    {
+      "time": "2:09",
+      "title": "Plurals"
+    },
+    {
+      "time": "3:18",
+      "title": "Text without a localizer"
+    },
+    {
+      "time": "4:07",
+      "title": "Notes and analyzers"
+    },
+    {
+      "time": "4:40",
+      "title": "Extracting templates"
+    },
+    {
+      "time": "6:18",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -50,5 +87,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Localization"
-  }
+  },
+  "length": "6:34"
 }
