@@ -24,7 +24,48 @@
     "Orchard Core",
     "OpenID Connect"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "How the flow works"
+    },
+    {
+      "time": "0:59",
+      "title": "Prepare the site"
+    },
+    {
+      "time": "1:47",
+      "title": "Create a role"
+    },
+    {
+      "time": "2:22",
+      "title": "Register the application"
+    },
+    {
+      "time": "3:06",
+      "title": "Request an access token"
+    },
+    {
+      "time": "3:35",
+      "title": "Call the Content API"
+    },
+    {
+      "time": "4:40",
+      "title": "See the result"
+    },
+    {
+      "time": "5:03",
+      "title": "When a call fails"
+    },
+    {
+      "time": "5:52",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "OpenID Connect documentation",
@@ -51,5 +92,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.OpenId.Server"
-  }
+  },
+  "length": "6:05"
 }
