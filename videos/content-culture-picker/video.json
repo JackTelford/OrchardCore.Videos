@@ -78,5 +78,10 @@
     "pullRequest": null,
     "feature": "OrchardCore.ContentLocalization.ContentCulturePicker"
   },
-  "length": "4:16"
+  "length": "4:16",
+  "youtube": {
+    "id": "nYACOGIK6Dc",
+    "url": "https://youtu.be/nYACOGIK6Dc",
+    "version": "v1"
+  }
 }
