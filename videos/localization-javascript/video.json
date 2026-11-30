@@ -25,7 +25,40 @@
     "Orchard Core",
     "Localization"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why scripts need a localizer"
+    },
+    {
+      "time": "0:46",
+      "title": "Write a localizer"
+    },
+    {
+      "time": "1:27",
+      "title": "Pass the strings to the script"
+    },
+    {
+      "time": "2:14",
+      "title": "Translate with PO files"
+    },
+    {
+      "time": "2:41",
+      "title": "See it in the admin"
+    },
+    {
+      "time": "3:11",
+      "title": "Groups and templates"
+    },
+    {
+      "time": "3:43",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -52,5 +85,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Localization"
-  }
+  },
+  "length": "3:55"
 }
