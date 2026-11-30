@@ -26,7 +26,36 @@
     "Orchard Core",
     "OpenID Connect"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:19",
+      "title": "Why keep the keys as secrets"
+    },
+    {
+      "time": "1:04",
+      "title": "Enable the feature"
+    },
+    {
+      "time": "1:40",
+      "title": "Create the keys"
+    },
+    {
+      "time": "2:45",
+      "title": "Select the keys"
+    },
+    {
+      "time": "3:41",
+      "title": "Existing certificates"
+    },
+    {
+      "time": "4:07",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -48,5 +77,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.OpenId.Secrets"
-  }
+  },
+  "length": "4:19"
 }
