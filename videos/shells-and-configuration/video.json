@@ -20,7 +20,44 @@
     "Orchard Core",
     "Multi-Tenancy"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Settings and configuration"
+    },
+    {
+      "time": "1:08",
+      "title": "Layers of configuration"
+    },
+    {
+      "time": "2:01",
+      "title": "Preparing a tenant"
+    },
+    {
+      "time": "2:47",
+      "title": "Changing a tenant"
+    },
+    {
+      "time": "3:29",
+      "title": "One database for every tenant"
+    },
+    {
+      "time": "4:14",
+      "title": "Reading configuration"
+    },
+    {
+      "time": "4:58",
+      "title": "Shared stores"
+    },
+    {
+      "time": "6:32",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation: Shells Configuration Providers",
@@ -52,5 +89,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "topic:Shells"
-  }
+  },
+  "length": "6:47"
 }
