@@ -122,7 +122,7 @@ to make a video again, or to change how it appears on YouTube.
 | [GraphiQL: Explore and Test GraphQL Queries](videos/graphql-graphiql) | 4:51 | [https://youtu.be/hPLW6nseZLc](https://youtu.be/hPLW6nseZLc) | OrchardCMS/OrchardCore |
 | [GraphQL: Query Your Content With One Request](videos/graphql-overview) | 5:41 | [https://youtu.be/EIKK4pd2PnM](https://youtu.be/EIKK4pd2PnM) | OrchardCMS/OrchardCore |
 | [GraphQL: Settings, Permissions and Hidden Fields](videos/graphql-settings-permissions) | 5:15 | [https://youtu.be/ZCLYzA6TOPk](https://youtu.be/ZCLYzA6TOPk) | OrchardCMS/OrchardCore |
-| [Headless: Serve Content to Any Front End](videos/headless-front-end) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Headless: Serve Content to Any Front End](videos/headless-front-end) | 6:11 | [https://youtu.be/Kv9_JD4QIj8](https://youtu.be/Kv9_JD4QIj8) | OrchardCMS/OrchardCore |
 | [Health Checks: Let Your Host Know the Site Is Up](videos/health-checks) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Home Page: Choose What Your Site Shows First](videos/home-route) | 3:46 | [https://youtu.be/8Qm1voUuZW8](https://youtu.be/8Qm1voUuZW8) | OrchardCMS/OrchardCore |
 | [Html and Markdown: Write the Body of Your Content](videos/html-and-markdown-editors) | 5:10 | [https://youtu.be/3clJc4yscS0](https://youtu.be/3clJc4yscS0) | OrchardCMS/OrchardCore |
