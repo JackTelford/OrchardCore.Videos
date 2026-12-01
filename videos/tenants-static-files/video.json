@@ -23,7 +23,40 @@
     "Orchard Core",
     "Multi-Tenancy"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:20",
+      "title": "Why a provider per tenant"
+    },
+    {
+      "time": "0:54",
+      "title": "Enable the feature"
+    },
+    {
+      "time": "1:46",
+      "title": "Add files to a tenant"
+    },
+    {
+      "time": "2:15",
+      "title": "Request the files"
+    },
+    {
+      "time": "2:41",
+      "title": "How it works"
+    },
+    {
+      "time": "3:28",
+      "title": "Good to know"
+    },
+    {
+      "time": "4:00",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -45,5 +78,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Tenants.FileProvider"
-  }
+  },
+  "length": "4:13"
 }
