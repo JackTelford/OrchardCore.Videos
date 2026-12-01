@@ -239,7 +239,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Tenants: Create a Tenant and Set It Up](videos/tenants-create-and-setup) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Tenant Feature Profiles: Limit the Features of Each Tenant](videos/tenants-feature-profiles) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Tenants: Edit, Disable, Reload and Remove](videos/tenants-manage) |  | not uploaded | OrchardCMS/OrchardCore |
-| [Tenants: Run Many Sites From One Application](videos/tenants-overview) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Tenants: Run Many Sites From One Application](videos/tenants-overview) | 4:56 | [https://youtu.be/Bf5UuejN_4w](https://youtu.be/Bf5UuejN_4w) | OrchardCMS/OrchardCore |
 | [Static Files per Tenant: Serve Each Tenant's Own Files](videos/tenants-static-files) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Workflows for Tenants: Create and Set Up Tenants Automatically](videos/tenants-workflow-tasks) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Test Drive Orchard Core: Run It From Source](videos/test-drive-orchard-core) | 4:56 | [https://youtu.be/yY0zPvmLsjg](https://youtu.be/yY0zPvmLsjg) | OrchardCMS/OrchardCore |
