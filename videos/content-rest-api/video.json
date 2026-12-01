@@ -24,7 +24,52 @@
     "Orchard Core",
     "Headless and APIs"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:19",
+      "title": "The Content API"
+    },
+    {
+      "time": "1:01",
+      "title": "Authentication"
+    },
+    {
+      "time": "1:48",
+      "title": "Permissions"
+    },
+    {
+      "time": "2:38",
+      "title": "Create an item"
+    },
+    {
+      "time": "3:21",
+      "title": "Read an item"
+    },
+    {
+      "time": "3:36",
+      "title": "Update an item"
+    },
+    {
+      "time": "4:13",
+      "title": "Check the result"
+    },
+    {
+      "time": "4:35",
+      "title": "Delete an item"
+    },
+    {
+      "time": "4:59",
+      "title": "Status codes"
+    },
+    {
+      "time": "5:41",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -46,5 +91,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Contents"
-  }
+  },
+  "length": "5:55"
 }
