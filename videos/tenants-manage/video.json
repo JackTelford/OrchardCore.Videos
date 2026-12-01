@@ -22,7 +22,40 @@
     "Orchard Core",
     "Multi-Tenancy"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:13",
+      "title": "The Tenants list"
+    },
+    {
+      "time": "1:08",
+      "title": "Tenant states"
+    },
+    {
+      "time": "1:45",
+      "title": "Edit a tenant"
+    },
+    {
+      "time": "2:41",
+      "title": "Disable and enable a tenant"
+    },
+    {
+      "time": "3:22",
+      "title": "Reload a tenant"
+    },
+    {
+      "time": "3:54",
+      "title": "Several tenants at once"
+    },
+    {
+      "time": "4:31",
+      "title": "Remove a tenant"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -44,5 +77,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Tenants"
-  }
+  },
+  "length": "5:25"
 }
