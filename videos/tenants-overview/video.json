@@ -22,7 +22,40 @@
     "Orchard Core",
     "Multi-Tenancy"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "What a tenant is"
+    },
+    {
+      "time": "1:14",
+      "title": "The Tenants module"
+    },
+    {
+      "time": "2:07",
+      "title": "Enable the Tenants feature"
+    },
+    {
+      "time": "2:33",
+      "title": "The list of tenants"
+    },
+    {
+      "time": "3:17",
+      "title": "States and actions"
+    },
+    {
+      "time": "4:05",
+      "title": "Add Tenant"
+    },
+    {
+      "time": "4:46",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -44,5 +77,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Tenants"
-  }
+  },
+  "length": "4:56"
 }
