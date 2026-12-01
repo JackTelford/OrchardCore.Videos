@@ -22,7 +22,40 @@
     "Orchard Core",
     "Multi-Tenancy"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why feature profiles"
+    },
+    {
+      "time": "0:54",
+      "title": "How rules work"
+    },
+    {
+      "time": "1:41",
+      "title": "Enable the feature"
+    },
+    {
+      "time": "2:14",
+      "title": "Create a feature profile"
+    },
+    {
+      "time": "3:15",
+      "title": "Assign a profile to a tenant"
+    },
+    {
+      "time": "3:48",
+      "title": "Check the result"
+    },
+    {
+      "time": "4:35",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -44,5 +77,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Tenants.FeatureProfiles"
-  }
+  },
+  "length": "4:48"
 }
