@@ -92,5 +92,10 @@
     "pullRequest": null,
     "feature": "OrchardCore.Apis.GraphQL"
   },
-  "length": "5:31"
+  "length": "5:31",
+  "youtube": {
+    "id": "-IqgPEILc3s",
+    "url": "https://youtu.be/-IqgPEILc3s",
+    "version": "v1"
+  }
 }

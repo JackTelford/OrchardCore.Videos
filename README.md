@@ -118,7 +118,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Google Analytics and Tag Manager: Measure Your Visitors](videos/google-analytics-tag-manager) | 4:09 | [https://youtu.be/Vk-BUPp_Guo](https://youtu.be/Vk-BUPp_Guo) | OrchardCMS/OrchardCore |
 | [Google Sign-In: Let Users Sign In With Google](videos/google-login) | 4:15 | [https://youtu.be/lWP48Su6cP4](https://youtu.be/lWP48Su6cP4) | OrchardCMS/OrchardCore |
 | [Extend GraphQL: Add Your Own Types and Queries](videos/graphql-extend) |  | not uploaded | OrchardCMS/OrchardCore |
-| [GraphQL: Filter, Sort and Page Content Items](videos/graphql-filters-paging) |  | not uploaded | OrchardCMS/OrchardCore |
+| [GraphQL: Filter, Sort and Page Content Items](videos/graphql-filters-paging) | 5:31 | [https://youtu.be/-IqgPEILc3s](https://youtu.be/-IqgPEILc3s) | OrchardCMS/OrchardCore |
 | [GraphiQL: Explore and Test GraphQL Queries](videos/graphql-graphiql) | 4:51 | [https://youtu.be/hPLW6nseZLc](https://youtu.be/hPLW6nseZLc) | OrchardCMS/OrchardCore |
 | [GraphQL: Query Your Content With One Request](videos/graphql-overview) | 5:41 | [https://youtu.be/EIKK4pd2PnM](https://youtu.be/EIKK4pd2PnM) | OrchardCMS/OrchardCore |
 | [GraphQL: Settings, Permissions and Hidden Fields](videos/graphql-settings-permissions) |  | not uploaded | OrchardCMS/OrchardCore |
