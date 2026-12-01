@@ -5334,7 +5334,7 @@
     "docs": [
       "src/docs/reference/modules/OpenApi/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 4.5,
     "words": 673,
     "contentCommit": "",
@@ -5342,9 +5342,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/459",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "openapi-docs/v1",
+    "youtubeId": "Lg82OCVQEfA",
+    "publishedOn": "2026-12-01",
     "notes": ""
   },
   {
