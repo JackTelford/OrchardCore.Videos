@@ -23,7 +23,52 @@
     "Orchard Core",
     "Headless and APIs"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "What decoupled means"
+    },
+    {
+      "time": "1:06",
+      "title": "Add Orchard Core to a project"
+    },
+    {
+      "time": "1:56",
+      "title": "Set up the site"
+    },
+    {
+      "time": "2:44",
+      "title": "Model a blog post"
+    },
+    {
+      "time": "3:22",
+      "title": "Create a blog post"
+    },
+    {
+      "time": "3:44",
+      "title": "Render it in a Razor Page"
+    },
+    {
+      "time": "4:50",
+      "title": "Friendly addresses with Alias"
+    },
+    {
+      "time": "5:56",
+      "title": "Preview while you edit"
+    },
+    {
+      "time": "6:53",
+      "title": "Summary"
+    },
+    {
+      "time": "7:12",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -45,5 +90,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "guide:guides/decoupled-cms"
-  }
+  },
+  "length": "7:22"
 }
