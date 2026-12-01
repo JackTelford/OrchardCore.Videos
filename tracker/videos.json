@@ -4976,7 +4976,7 @@
     "docs": [
       "src/docs/reference/modules/Tenants/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 4.9,
     "words": 730,
     "contentCommit": "",
@@ -4984,9 +4984,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/446",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "tenants-manage/v1",
+    "youtubeId": "Vyo6Sw8toPM",
+    "publishedOn": "2026-12-01",
     "notes": ""
   },
   {
