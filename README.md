@@ -83,7 +83,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Data Protection Keys: Share Them Across Servers](videos/data-protection) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Data Sources: Expose Your Module's Data to Pipelines](videos/data-sources-developer) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Debugging Settings: Find the Template Behind Any Part of a Page](videos/debugging-settings) |  | not uploaded | OrchardCMS/OrchardCore |
-| [Decoupled CMS: Razor Pages With Orchard Core Content](videos/decoupled-cms) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Decoupled CMS: Razor Pages With Orchard Core Content](videos/decoupled-cms) | 7:22 | [https://youtu.be/vM_i1tQ175A](https://youtu.be/vM_i1tQ175A) | OrchardCMS/OrchardCore |
 | [Export Content From the List: Download, Add to Plan, Send](videos/deployment-content-actions) | 5:10 | [https://youtu.be/WifB7PNJ8v4](https://youtu.be/WifB7PNJ8v4) | OrchardCMS/OrchardCore |
 | [Import: Package and JSON Import](videos/deployment-import) | 3:48 | [https://youtu.be/8NVMg07NQwU](https://youtu.be/8NVMg07NQwU) | OrchardCMS/OrchardCore |
 | [Deployment: Move Configuration and Content Between Sites](videos/deployment-overview) | 4:37 | [https://youtu.be/FdvZOOeoi9A](https://youtu.be/FdvZOOeoi9A) | OrchardCMS/OrchardCore |

@@ -91,5 +91,10 @@
     "pullRequest": null,
     "feature": "guide:guides/decoupled-cms"
   },
-  "length": "7:22"
+  "length": "7:22",
+  "youtube": {
+    "id": "vM_i1tQ175A",
+    "url": "https://youtu.be/vM_i1tQ175A",
+    "version": "v1"
+  }
 }
