@@ -82,5 +82,10 @@
     "pullRequest": null,
     "feature": "OrchardCore.Contents.Deployment.Download"
   },
-  "length": "5:10"
+  "length": "5:10",
+  "youtube": {
+    "id": "WifB7PNJ8v4",
+    "url": "https://youtu.be/WifB7PNJ8v4",
+    "version": "v1"
+  }
 }
