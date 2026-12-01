@@ -22,7 +22,44 @@
     "Orchard Core",
     "GraphQL"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why GraphQL"
+    },
+    {
+      "time": "1:00",
+      "title": "Enable the module"
+    },
+    {
+      "time": "1:39",
+      "title": "Your first query"
+    },
+    {
+      "time": "2:34",
+      "title": "What the schema contains"
+    },
+    {
+      "time": "3:21",
+      "title": "Calling the endpoint"
+    },
+    {
+      "time": "4:33",
+      "title": "Configuration"
+    },
+    {
+      "time": "4:51",
+      "title": "Extending the schema"
+    },
+    {
+      "time": "5:26",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation: GraphQL module",
