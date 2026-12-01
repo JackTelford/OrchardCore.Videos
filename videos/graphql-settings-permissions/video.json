@@ -24,7 +24,32 @@
     "Orchard Core",
     "GraphQL"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Configuration options"
+    },
+    {
+      "time": "1:28",
+      "title": "Permissions"
+    },
+    {
+      "time": "3:15",
+      "title": "Hide types and parts"
+    },
+    {
+      "time": "4:18",
+      "title": "Hide in code"
+    },
+    {
+      "time": "5:03",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
