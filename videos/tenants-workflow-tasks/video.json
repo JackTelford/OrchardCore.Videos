@@ -24,7 +24,48 @@
     "Orchard Core",
     "Multi-Tenancy"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "The Tenant activities"
+    },
+    {
+      "time": "1:11",
+      "title": "Turn on the features"
+    },
+    {
+      "time": "1:33",
+      "title": "Create the workflow"
+    },
+    {
+      "time": "2:16",
+      "title": "Create the tenant"
+    },
+    {
+      "time": "2:53",
+      "title": "Set the tenant up"
+    },
+    {
+      "time": "3:33",
+      "title": "Publish and run"
+    },
+    {
+      "time": "4:03",
+      "title": "Open the tenant"
+    },
+    {
+      "time": "4:25",
+      "title": "When a task fails"
+    },
+    {
+      "time": "4:59",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation: Tenants",
@@ -51,5 +92,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Tenants"
-  }
+  },
+  "length": "5:09"
 }
