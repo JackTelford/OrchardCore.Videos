@@ -26,7 +26,44 @@
     "Orchard Core",
     "Headless and APIs"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:20",
+      "title": "How it works"
+    },
+    {
+      "time": "1:01",
+      "title": "Enable the features"
+    },
+    {
+      "time": "1:36",
+      "title": "Access and sign-in"
+    },
+    {
+      "time": "2:57",
+      "title": "Swagger UI"
+    },
+    {
+      "time": "3:29",
+      "title": "ReDoc and Scalar"
+    },
+    {
+      "time": "3:55",
+      "title": "Schema access"
+    },
+    {
+      "time": "4:35",
+      "title": "Document your own endpoints"
+    },
+    {
+      "time": "5:17",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -48,5 +85,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.OpenApi"
-  }
+  },
+  "length": "5:29"
 }
