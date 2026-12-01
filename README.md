@@ -59,7 +59,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Content Parts: Create Reusable Groups of Fields](videos/content-parts-reusable) | 4:36 | [https://youtu.be/W1Kl3Lekkvg](https://youtu.be/W1Kl3Lekkvg) | OrchardCMS/OrchardCore |
 | [Content Picker and User Picker Fields: Relate Content Items](videos/content-picker-fields) | 5:47 | [https://youtu.be/6a2SSz2Ky60](https://youtu.be/6a2SSz2Ky60) | OrchardCMS/OrchardCore |
 | [Content Preview: See Your Changes Before You Publish](videos/content-preview) | 3:33 | [https://youtu.be/4pEEdtzAkXs](https://youtu.be/4pEEdtzAkXs) | OrchardCMS/OrchardCore |
-| [Content API: Read and Write Content Items Over HTTP](videos/content-rest-api) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Content API: Read and Write Content Items Over HTTP](videos/content-rest-api) | 5:55 | [https://youtu.be/N9im9vzBmE8](https://youtu.be/N9im9vzBmE8) | OrchardCMS/OrchardCore |
 | [Content Types: Create a Type and Add Parts and Fields](videos/content-types-create) | 5:18 | [https://youtu.be/7OLZiWph0vs](https://youtu.be/7OLZiWph0vs) | OrchardCMS/OrchardCore |
 | [Content Types: Model the Content of Your Site](videos/content-types-overview) | 5:06 | [https://youtu.be/-wPGXu8ERwU](https://youtu.be/-wPGXu8ERwU) | OrchardCMS/OrchardCore |
 | [Content Type Settings: Creatable, Listable, Draftable and More](videos/content-types-settings) | 5:12 | [https://youtu.be/OAoSBQ8vurM](https://youtu.be/OAoSBQ8vurM) | OrchardCMS/OrchardCore |
