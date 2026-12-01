@@ -240,7 +240,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Tenant Feature Profiles: Limit the Features of Each Tenant](videos/tenants-feature-profiles) | 4:48 | [https://youtu.be/SeNaGbYA-Gc](https://youtu.be/SeNaGbYA-Gc) | OrchardCMS/OrchardCore |
 | [Tenants: Edit, Disable, Reload and Remove](videos/tenants-manage) | 5:25 | [https://youtu.be/Vyo6Sw8toPM](https://youtu.be/Vyo6Sw8toPM) | OrchardCMS/OrchardCore |
 | [Tenants: Run Many Sites From One Application](videos/tenants-overview) | 4:56 | [https://youtu.be/Bf5UuejN_4w](https://youtu.be/Bf5UuejN_4w) | OrchardCMS/OrchardCore |
-| [Static Files per Tenant: Serve Each Tenant's Own Files](videos/tenants-static-files) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Static Files per Tenant: Serve Each Tenant's Own Files](videos/tenants-static-files) | 4:13 | [https://youtu.be/ZmzkELDXgno](https://youtu.be/ZmzkELDXgno) | OrchardCMS/OrchardCore |
 | [Workflows for Tenants: Create and Set Up Tenants Automatically](videos/tenants-workflow-tasks) | 5:09 | [https://youtu.be/TkNsVJq5Hh8](https://youtu.be/TkNsVJq5Hh8) | OrchardCMS/OrchardCore |
 | [Test Drive Orchard Core: Run It From Source](videos/test-drive-orchard-core) | 4:56 | [https://youtu.be/yY0zPvmLsjg](https://youtu.be/yY0zPvmLsjg) | OrchardCMS/OrchardCore |
 | [Create a Theme: Your First Orchard Core Theme](videos/theme-create) | 5:53 | [https://youtu.be/wvpy233VVd4](https://youtu.be/wvpy233VVd4) | OrchardCMS/OrchardCore |
