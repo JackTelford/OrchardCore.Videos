@@ -4950,7 +4950,7 @@
     "docs": [
       "src/docs/reference/modules/Tenants/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 5.4,
     "words": 807,
     "contentCommit": "",
@@ -4958,9 +4958,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/445",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "tenants-create-and-setup/v1",
+    "youtubeId": "jBlV1QTiOdQ",
+    "publishedOn": "2026-12-01",
     "notes": ""
   },
   {

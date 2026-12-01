@@ -236,7 +236,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Taxonomies: Term Pages That List Their Content](videos/taxonomies-term-pages) | 4:01 | [https://youtu.be/NmtoLt7F65o](https://youtu.be/NmtoLt7F65o) | OrchardCMS/OrchardCore |
 | [Templates: Override Shapes From the Admin With Liquid](videos/templates-override-shapes) | 6:08 | [https://youtu.be/uowzQ9XOtwA](https://youtu.be/uowzQ9XOtwA) | OrchardCMS/OrchardCore |
 | [Templates: Preview a Template on Any Page Before You Save It](videos/templates-preview) |  | not uploaded | OrchardCMS/OrchardCore |
-| [Tenants: Create a Tenant and Set It Up](videos/tenants-create-and-setup) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Tenants: Create a Tenant and Set It Up](videos/tenants-create-and-setup) | 5:34 | [https://youtu.be/jBlV1QTiOdQ](https://youtu.be/jBlV1QTiOdQ) | OrchardCMS/OrchardCore |
 | [Tenant Feature Profiles: Limit the Features of Each Tenant](videos/tenants-feature-profiles) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Tenants: Edit, Disable, Reload and Remove](videos/tenants-manage) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Tenants: Run Many Sites From One Application](videos/tenants-overview) | 4:56 | [https://youtu.be/Bf5UuejN_4w](https://youtu.be/Bf5UuejN_4w) | OrchardCMS/OrchardCore |
