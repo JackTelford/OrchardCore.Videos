@@ -22,7 +22,40 @@
     "Orchard Core",
     "Deployment"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:13",
+      "title": "Three actions on the list"
+    },
+    {
+      "time": "0:58",
+      "title": "Enable the features"
+    },
+    {
+      "time": "1:37",
+      "title": "View or download as JSON"
+    },
+    {
+      "time": "2:22",
+      "title": "Add content to a plan"
+    },
+    {
+      "time": "3:34",
+      "title": "Choose the export plan"
+    },
+    {
+      "time": "4:09",
+      "title": "Export to a target"
+    },
+    {
+      "time": "4:56",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -48,5 +81,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Contents.Deployment.Download"
-  }
+  },
+  "length": "5:10"
 }
