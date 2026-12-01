@@ -5030,7 +5030,7 @@
       "src/docs/reference/modules/Tenants/README.md",
       "src/docs/reference/modules/Workflows/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 4.6,
     "words": 690,
     "contentCommit": "",
@@ -5038,9 +5038,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/448",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "tenants-workflow-tasks/v1",
+    "youtubeId": "TkNsVJq5Hh8",
+    "publishedOn": "2026-12-01",
     "notes": "Admin video: type plain values only; no Liquid or JavaScript expression on screen."
   },
   {
