@@ -5222,7 +5222,7 @@
       "src/docs/reference/modules/Apis.GraphQL/README.md",
       "src/docs/reference/modules/Apis.GraphQL.Abstractions/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 6.1,
     "words": 921,
     "contentCommit": "",
@@ -5230,9 +5230,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/455",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "graphql-extend/v1",
+    "youtubeId": "X6EIicxQO1Q",
+    "publishedOn": "2026-12-01",
     "notes": ""
   },
   {
