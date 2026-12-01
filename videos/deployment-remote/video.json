@@ -22,7 +22,40 @@
     "Orchard Core",
     "Deployment"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "How remote deployment works"
+    },
+    {
+      "time": "1:05",
+      "title": "Create a remote client"
+    },
+    {
+      "time": "1:56",
+      "title": "Create a remote instance"
+    },
+    {
+      "time": "3:17",
+      "title": "Execute a plan"
+    },
+    {
+      "time": "4:11",
+      "title": "Check the destination"
+    },
+    {
+      "time": "4:33",
+      "title": "Security and troubleshooting"
+    },
+    {
+      "time": "5:55",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -44,5 +77,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Deployment.Remote"
-  }
+  },
+  "length": "6:08"
 }
