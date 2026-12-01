@@ -24,7 +24,36 @@
     "Orchard Core",
     "Headless and APIs"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:19",
+      "title": "What headless means"
+    },
+    {
+      "time": "0:53",
+      "title": "Read content with GraphQL"
+    },
+    {
+      "time": "2:01",
+      "title": "Allow the browser with CORS"
+    },
+    {
+      "time": "3:34",
+      "title": "Protect the API with OpenID Connect"
+    },
+    {
+      "time": "5:23",
+      "title": "Set it up with a recipe"
+    },
+    {
+      "time": "5:54",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "GraphQL documentation",
@@ -61,5 +90,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Apis.GraphQL"
-  }
+  },
+  "length": "6:11"
 }
