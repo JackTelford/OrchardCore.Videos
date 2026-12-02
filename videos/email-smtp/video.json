@@ -26,7 +26,36 @@
     "Orchard Core",
     "Email, SMS and Notifications"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Email in Orchard Core"
+    },
+    {
+      "time": "1:12",
+      "title": "Enable the provider"
+    },
+    {
+      "time": "1:53",
+      "title": "Configure SMTP"
+    },
+    {
+      "time": "3:42",
+      "title": "Send a test email"
+    },
+    {
+      "time": "4:28",
+      "title": "Check the message"
+    },
+    {
+      "time": "4:49",
+      "title": "When a test fails"
+    }
+  ],
   "links": [
     {
       "label": "Documentation: Email",
@@ -53,5 +82,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Email"
-  }
+  },
+  "length": "5:14"
 }
