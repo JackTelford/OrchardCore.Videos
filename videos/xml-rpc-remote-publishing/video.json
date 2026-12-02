@@ -23,7 +23,40 @@
     "Orchard Core",
     "Headless and APIs"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Two features, one endpoint"
+    },
+    {
+      "time": "0:48",
+      "title": "Enabling the features"
+    },
+    {
+      "time": "1:20",
+      "title": "How a client finds your blog"
+    },
+    {
+      "time": "2:01",
+      "title": "What a client can do"
+    },
+    {
+      "time": "3:04",
+      "title": "A post from a client"
+    },
+    {
+      "time": "3:30",
+      "title": "Extending the API"
+    },
+    {
+      "time": "4:14",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -45,5 +78,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.XmlRpc"
-  }
+  },
+  "length": "4:26"
 }
