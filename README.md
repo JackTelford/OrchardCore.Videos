@@ -111,7 +111,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Flow and Bag Parts: Templates and Alternates for Their Widgets](videos/flows-templates) | 5:09 | [https://youtu.be/bWLqMEdn8ec](https://youtu.be/bWLqMEdn8ec) | OrchardCMS/OrchardCore |
 | [Forms: Build a Contact Form From Widgets](videos/forms-contact-form) | 5:53 | [https://youtu.be/5vxo4KyFz7M](https://youtu.be/5vxo4KyFz7M) | OrchardCMS/OrchardCore |
 | [Forms: Validate What Visitors Type](videos/forms-validation) | 4:34 | [https://youtu.be/lPpDrQrfd4Q](https://youtu.be/lPpDrQrfd4Q) | OrchardCMS/OrchardCore |
-| [Forms and Workflows: Process Each Submission](videos/forms-workflows) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Forms and Workflows: Process Each Submission](videos/forms-workflows) | 6:25 | [https://youtu.be/BC-geQqktG8](https://youtu.be/BC-geQqktG8) | OrchardCMS/OrchardCore |
 | [Implement Full-Text Search: From Index to Results Page](videos/full-text-search-guide) | 6:33 | [https://youtu.be/2TT3osinTII](https://youtu.be/2TT3osinTII) | OrchardCMS/OrchardCore |
 | [GitHub Sign-In: Let Developers Sign In With GitHub](videos/github-login) | 3:53 | [https://youtu.be/1NYmVLhTuQA](https://youtu.be/1NYmVLhTuQA) | OrchardCMS/OrchardCore |
 | [Go to Production: A Checklist for a Live Orchard Core Site](videos/go-to-production) |  | not uploaded | OrchardCMS/OrchardCore |
