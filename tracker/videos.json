@@ -5360,14 +5360,14 @@
     "docs": [
       "src/docs/guides/create-blazor-cms/README.md"
     ],
-    "status": "recorded",
+    "status": "in-review",
     "estimatedMinutes": 6.8,
     "words": 1025,
     "contentCommit": "",
     "recordedBy": "wipke",
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
-    "pullRequest": "",
+    "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/461",
     "release": "",
     "youtubeId": "",
     "publishedOn": "",
