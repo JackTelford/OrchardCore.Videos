@@ -83,5 +83,10 @@
     "pullRequest": null,
     "feature": "OrchardCore.Email"
   },
-  "length": "5:14"
+  "length": "5:14",
+  "youtube": {
+    "id": "OquGRm3GiMA",
+    "url": "https://youtu.be/OquGRm3GiMA",
+    "version": "v1"
+  }
 }

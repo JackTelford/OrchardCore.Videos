@@ -99,7 +99,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Elasticsearch: Search Indexes on an Elasticsearch Server](videos/elasticsearch-search) | 5:16 | [https://youtu.be/Nmv3RxGGVgk](https://youtu.be/Nmv3RxGGVgk) | OrchardCMS/OrchardCore |
 | [Azure Communication Services Email](videos/email-azure-communication-services) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Send Email, SMS and Notifications From Your Module](videos/email-sms-in-code) |  | not uploaded | OrchardCMS/OrchardCore |
-| [Email: Configure SMTP and Send a Test Email](videos/email-smtp) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Email: Configure SMTP and Send a Test Email](videos/email-smtp) | 5:14 | [https://youtu.be/OquGRm3GiMA](https://youtu.be/OquGRm3GiMA) | OrchardCMS/OrchardCore |
 | [Encoding Settings: Render Non-ASCII Text Without Encoding](videos/encoding-settings) |  | not uploaded | OrchardCMS/OrchardCore |
 | [External Login: Let Users Sign In With Other Accounts](videos/external-login-settings) | 5:26 | [https://youtu.be/rdvzMqmB2g8](https://youtu.be/rdvzMqmB2g8) | OrchardCMS/OrchardCore |
 | [Features: Dependencies and Features That Enable Others](videos/features-dependencies) | 3:45 | [https://youtu.be/3tyO-8nl5EQ](https://youtu.be/3tyO-8nl5EQ) | OrchardCMS/OrchardCore |
