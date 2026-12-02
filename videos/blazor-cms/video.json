@@ -23,7 +23,48 @@
     "Orchard Core",
     "Headless and APIs"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "How it fits together"
+    },
+    {
+      "time": "0:55",
+      "title": "The content"
+    },
+    {
+      "time": "1:36",
+      "title": "The Razor class library"
+    },
+    {
+      "time": "2:25",
+      "title": "Serving Blazor from Orchard Core"
+    },
+    {
+      "time": "2:59",
+      "title": "Rendering content items"
+    },
+    {
+      "time": "4:22",
+      "title": "Adding a tenant"
+    },
+    {
+      "time": "5:26",
+      "title": "The base URL"
+    },
+    {
+      "time": "6:33",
+      "title": "Interactive components"
+    },
+    {
+      "time": "7:23",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -45,5 +86,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "guide:guides/create-blazor-cms"
-  }
+  },
+  "length": "7:38"
 }
