@@ -5554,7 +5554,7 @@
     "docs": [
       "src/docs/reference/modules/Forms/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 5.8,
     "words": 865,
     "contentCommit": "",
@@ -5562,9 +5562,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/468",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "forms-contact-form/v1",
+    "youtubeId": "5vxo4KyFz7M",
+    "publishedOn": "2026-12-02",
     "notes": ""
   },
   {

@@ -109,7 +109,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Bag Part: Embed Content Items Inside a Content Item](videos/flows-bag-part) | 4:53 | [https://youtu.be/EBz1f1Bgcgw](https://youtu.be/EBz1f1Bgcgw) | OrchardCMS/OrchardCore |
 | [Flow Part: Build Pages From Widgets](videos/flows-flow-part) | 5:16 | [https://youtu.be/kuIT3d1zubg](https://youtu.be/kuIT3d1zubg) | OrchardCMS/OrchardCore |
 | [Flow and Bag Parts: Templates and Alternates for Their Widgets](videos/flows-templates) | 5:09 | [https://youtu.be/bWLqMEdn8ec](https://youtu.be/bWLqMEdn8ec) | OrchardCMS/OrchardCore |
-| [Forms: Build a Contact Form From Widgets](videos/forms-contact-form) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Forms: Build a Contact Form From Widgets](videos/forms-contact-form) | 5:53 | [https://youtu.be/5vxo4KyFz7M](https://youtu.be/5vxo4KyFz7M) | OrchardCMS/OrchardCore |
 | [Forms: Validate What Visitors Type](videos/forms-validation) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Forms and Workflows: Process Each Submission](videos/forms-workflows) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Implement Full-Text Search: From Index to Results Page](videos/full-text-search-guide) | 6:33 | [https://youtu.be/2TT3osinTII](https://youtu.be/2TT3osinTII) | OrchardCMS/OrchardCore |
