@@ -23,7 +23,52 @@
     "Orchard Core",
     "Data Pipelines"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:14",
+      "title": "How a pipeline works"
+    },
+    {
+      "time": "0:55",
+      "title": "Create the pipeline"
+    },
+    {
+      "time": "1:46",
+      "title": "Read the blog posts"
+    },
+    {
+      "time": "2:49",
+      "title": "Write the CSV file"
+    },
+    {
+      "time": "3:40",
+      "title": "Save the file"
+    },
+    {
+      "time": "4:33",
+      "title": "Publish the pipeline"
+    },
+    {
+      "time": "4:54",
+      "title": "Who can publish and run"
+    },
+    {
+      "time": "5:20",
+      "title": "Run the pipeline"
+    },
+    {
+      "time": "5:53",
+      "title": "Find the file"
+    },
+    {
+      "time": "6:12",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -50,5 +95,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.DataPipelines"
-  }
+  },
+  "length": "6:28"
 }
