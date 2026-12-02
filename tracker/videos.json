@@ -5469,7 +5469,7 @@
       "src/docs/reference/modules/Sms/README.md",
       "src/docs/reference/modules/Sms.Azure/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 3.9,
     "words": 580,
     "contentCommit": "",
@@ -5477,9 +5477,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/465",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "sms-settings/v1",
+    "youtubeId": "f_C50Hp40A8",
+    "publishedOn": "2026-12-02",
     "notes": "External service: use the provider that writes messages to the log, or fake values without sending."
   },
   {

@@ -83,5 +83,10 @@
     "pullRequest": null,
     "feature": "OrchardCore.Sms"
   },
-  "length": "4:16"
+  "length": "4:16",
+  "youtube": {
+    "id": "f_C50Hp40A8",
+    "url": "https://youtu.be/f_C50Hp40A8",
+    "version": "v1"
+  }
 }
