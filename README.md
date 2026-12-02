@@ -98,7 +98,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Dynamic Cache: Cache Parts of a Page](videos/dynamic-cache) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Elasticsearch: Search Indexes on an Elasticsearch Server](videos/elasticsearch-search) | 5:16 | [https://youtu.be/Nmv3RxGGVgk](https://youtu.be/Nmv3RxGGVgk) | OrchardCMS/OrchardCore |
 | [Azure Communication Services Email](videos/email-azure-communication-services) | 4:22 | [https://youtu.be/FOt1wX2NPRI](https://youtu.be/FOt1wX2NPRI) | OrchardCMS/OrchardCore |
-| [Send Email, SMS and Notifications From Your Module](videos/email-sms-in-code) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Send Email, SMS and Notifications From Your Module](videos/email-sms-in-code) | 6:04 | [https://youtu.be/WFYZg9GzPcE](https://youtu.be/WFYZg9GzPcE) | OrchardCMS/OrchardCore |
 | [Email: Configure SMTP and Send a Test Email](videos/email-smtp) | 5:14 | [https://youtu.be/OquGRm3GiMA](https://youtu.be/OquGRm3GiMA) | OrchardCMS/OrchardCore |
 | [Encoding Settings: Render Non-ASCII Text Without Encoding](videos/encoding-settings) |  | not uploaded | OrchardCMS/OrchardCore |
 | [External Login: Let Users Sign In With Other Accounts](videos/external-login-settings) | 5:26 | [https://youtu.be/rdvzMqmB2g8](https://youtu.be/rdvzMqmB2g8) | OrchardCMS/OrchardCore |
