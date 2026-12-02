@@ -25,7 +25,44 @@
     "Orchard Core",
     "Forms"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "From a form to a workflow"
+    },
+    {
+      "time": "1:15",
+      "title": "Start the workflow"
+    },
+    {
+      "time": "2:08",
+      "title": "Validate the fields"
+    },
+    {
+      "time": "3:17",
+      "title": "Handle a valid submission"
+    },
+    {
+      "time": "4:17",
+      "title": "Connect the form"
+    },
+    {
+      "time": "4:46",
+      "title": "Try it"
+    },
+    {
+      "time": "5:22",
+      "title": "Behind the redirect"
+    },
+    {
+      "time": "6:12",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Forms documentation",
@@ -52,5 +89,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Forms"
-  }
+  },
+  "length": "6:25"
 }
