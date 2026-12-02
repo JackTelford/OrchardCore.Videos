@@ -37,7 +37,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Azure Key Vault Configuration: Keep Settings Out of Files](videos/azure-key-vault-configuration) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Background Tasks: See, Schedule and Run Them](videos/background-tasks) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Write a Background Task: Schedules, Locks and Monitoring](videos/background-tasks-developer) |  | not uploaded | OrchardCMS/OrchardCore |
-| [Blazor: A Blazor Server Front End for Orchard Core Content](videos/blazor-cms) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Blazor: A Blazor Server Front End for Orchard Core Content](videos/blazor-cms) | 7:38 | [https://youtu.be/3-LRamRbYBc](https://youtu.be/3-LRamRbYBc) | OrchardCMS/OrchardCore |
 | [Build a Blog: Posts, Categories, Tags and a Menu](videos/build-a-blog) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Launch a Coming Soon Page While You Build Your Site](videos/build-a-coming-soon-page) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Build a Company Website With the Agency Theme](videos/build-a-company-website) |  | not uploaded | OrchardCMS/OrchardCore |

@@ -87,5 +87,10 @@
     "pullRequest": null,
     "feature": "guide:guides/create-blazor-cms"
   },
-  "length": "7:38"
+  "length": "7:38",
+  "youtube": {
+    "id": "3-LRamRbYBc",
+    "url": "https://youtu.be/3-LRamRbYBc",
+    "version": "v1"
+  }
 }
