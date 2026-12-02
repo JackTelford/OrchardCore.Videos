@@ -24,7 +24,32 @@
     "Orchard Core",
     "Data Pipelines"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "How runs and schedules work"
+    },
+    {
+      "time": "0:55",
+      "title": "Start a run"
+    },
+    {
+      "time": "1:34",
+      "title": "Schedule a pipeline"
+    },
+    {
+      "time": "2:41",
+      "title": "Read the run history"
+    },
+    {
+      "time": "3:59",
+      "title": "Cancel runs, keep the history"
+    }
+  ],
   "links": [
     {
       "label": "Data Pipelines documentation",
@@ -51,5 +76,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.DataPipelines"
-  }
+  },
+  "length": "4:25"
 }
