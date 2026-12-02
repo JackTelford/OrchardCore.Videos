@@ -23,7 +23,40 @@
     "Orchard Core",
     "Data Pipelines"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why Data Pipelines"
+    },
+    {
+      "time": "1:02",
+      "title": "Enable Data Pipelines"
+    },
+    {
+      "time": "1:27",
+      "title": "Create a pipeline"
+    },
+    {
+      "time": "2:01",
+      "title": "Build a pipeline"
+    },
+    {
+      "time": "3:09",
+      "title": "Publish and run"
+    },
+    {
+      "time": "4:16",
+      "title": "What else pipelines do"
+    },
+    {
+      "time": "4:57",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Data Pipelines documentation",
@@ -50,5 +83,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.DataPipelines"
-  }
+  },
+  "length": "5:07"
 }
