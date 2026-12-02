@@ -23,7 +23,40 @@
     "Orchard Core",
     "Email, SMS and Notifications"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Three services"
+    },
+    {
+      "time": "1:04",
+      "title": "Send an email"
+    },
+    {
+      "time": "2:03",
+      "title": "Send an SMS"
+    },
+    {
+      "time": "2:58",
+      "title": "Notify a user"
+    },
+    {
+      "time": "4:15",
+      "title": "Notification types"
+    },
+    {
+      "time": "5:17",
+      "title": "Extension points"
+    },
+    {
+      "time": "5:51",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Email documentation",
@@ -55,5 +88,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Email"
-  }
+  },
+  "length": "6:04"
 }
