@@ -23,7 +23,36 @@
     "Orchard Core",
     "Email, SMS and Notifications"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:19",
+      "title": "How the providers work"
+    },
+    {
+      "time": "1:07",
+      "title": "Enable the feature"
+    },
+    {
+      "time": "1:28",
+      "title": "Configure the provider"
+    },
+    {
+      "time": "2:40",
+      "title": "Test the provider"
+    },
+    {
+      "time": "3:25",
+      "title": "Good to know"
+    },
+    {
+      "time": "4:07",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -45,5 +74,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Email.Azure"
-  }
+  },
+  "length": "4:22"
 }
