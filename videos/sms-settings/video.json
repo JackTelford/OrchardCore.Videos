@@ -22,7 +22,40 @@
     "Orchard Core",
     "Email, SMS and Notifications"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "How SMS works"
+    },
+    {
+      "time": "1:00",
+      "title": "Enable the SMS feature"
+    },
+    {
+      "time": "1:22",
+      "title": "Choose the default provider"
+    },
+    {
+      "time": "1:55",
+      "title": "Send a test message"
+    },
+    {
+      "time": "2:30",
+      "title": "Configure Twilio"
+    },
+    {
+      "time": "3:24",
+      "title": "Azure Communication Services"
+    },
+    {
+      "time": "4:04",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation: SMS",
@@ -49,5 +82,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Sms"
-  }
+  },
+  "length": "4:16"
 }
