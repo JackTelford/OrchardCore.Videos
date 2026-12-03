@@ -46,7 +46,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Build a Members Area: Registration, Roles and Members-Only Pages](videos/build-a-members-area) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Build a Multilingual Site: Cultures, Translations and a Picker](videos/build-a-multilingual-site) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Build a Product Catalog: Types, Categories and Search](videos/build-a-product-catalog) |  | not uploaded | OrchardCMS/OrchardCore |
-| [Configuration: appsettings, Environment Variables and Tenants](videos/configuration-appsettings) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Configuration: appsettings, Environment Variables and Tenants](videos/configuration-appsettings) | 6:58 | [https://youtu.be/I4IaYm3DQ4I](https://youtu.be/I4IaYm3DQ4I) | OrchardCMS/OrchardCore |
 | [Content Culture Picker: Let Visitors Switch Languages](videos/content-culture-picker) | 4:16 | [https://youtu.be/nYACOGIK6Dc](https://youtu.be/nYACOGIK6Dc) | OrchardCMS/OrchardCore |
 | [Content Definition Stores: Keep Types in the Database or a File](videos/content-definition-stores) | 4:17 | [https://youtu.be/ybiJ2vcaFKc](https://youtu.be/ybiJ2vcaFKc) | OrchardCMS/OrchardCore |
 | [Content Definitions in Code: Migrations and Recipes](videos/content-definitions-in-code) | 6:38 | [https://youtu.be/NvF7c7HLinc](https://youtu.be/NvF7c7HLinc) | OrchardCMS/OrchardCore |
