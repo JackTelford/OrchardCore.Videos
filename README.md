@@ -192,7 +192,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Write a Recipe: Steps, Variables and Content](videos/recipes-write) | 7:05 | [https://youtu.be/hVMj_NCehak](https://youtu.be/hVMj_NCehak) | OrchardCMS/OrchardCore |
 | [Redis: Distributed Cache, Locks, Bus and Data Protection](videos/redis) | 6:49 | [https://youtu.be/sKssHcovFW8](https://youtu.be/sKssHcovFW8) | OrchardCMS/OrchardCore |
 | [Resources: Declare and Include Scripts and Stylesheets](videos/resources-scripts-styles) | 6:03 | [https://youtu.be/Iy_tJVNDFRs](https://youtu.be/Iy_tJVNDFRs) | OrchardCMS/OrchardCore |
-| [Response Compression: Smaller Responses With Gzip and Brotli](videos/response-compression) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Response Compression: Smaller Responses With Gzip and Brotli](videos/response-compression) | 4:24 | [https://youtu.be/EpXCkmH2K2E](https://youtu.be/EpXCkmH2K2E) | OrchardCMS/OrchardCore |
 | [Roles and Permissions: Control Who Can Do What](videos/roles-and-permissions) | 5:36 | [https://youtu.be/Jz57DRQlIts](https://youtu.be/Jz57DRQlIts) | OrchardCMS/OrchardCore |
 | [Content Permissions: By Content Type and by Owner](videos/roles-content-permissions) | 5:39 | [https://youtu.be/dm2dLVWDg08](https://youtu.be/dm2dLVWDg08) | OrchardCMS/OrchardCore |
 | [Rules: Conditions That Decide When a Layer Shows](videos/rules-conditions) | 5:39 | [https://youtu.be/hBkhnyMqNW8](https://youtu.be/hBkhnyMqNW8) | OrchardCMS/OrchardCore |
