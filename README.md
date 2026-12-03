@@ -114,7 +114,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Forms and Workflows: Process Each Submission](videos/forms-workflows) | 6:25 | [https://youtu.be/BC-geQqktG8](https://youtu.be/BC-geQqktG8) | OrchardCMS/OrchardCore |
 | [Implement Full-Text Search: From Index to Results Page](videos/full-text-search-guide) | 6:33 | [https://youtu.be/2TT3osinTII](https://youtu.be/2TT3osinTII) | OrchardCMS/OrchardCore |
 | [GitHub Sign-In: Let Developers Sign In With GitHub](videos/github-login) | 3:53 | [https://youtu.be/1NYmVLhTuQA](https://youtu.be/1NYmVLhTuQA) | OrchardCMS/OrchardCore |
-| [Go to Production: A Checklist for a Live Orchard Core Site](videos/go-to-production) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Go to Production: A Checklist for a Live Orchard Core Site](videos/go-to-production) | 7:57 | [https://youtu.be/nS5B2-u_T90](https://youtu.be/nS5B2-u_T90) | OrchardCMS/OrchardCore |
 | [Google Analytics and Tag Manager: Measure Your Visitors](videos/google-analytics-tag-manager) | 4:09 | [https://youtu.be/Vk-BUPp_Guo](https://youtu.be/Vk-BUPp_Guo) | OrchardCMS/OrchardCore |
 | [Google Sign-In: Let Users Sign In With Google](videos/google-login) | 4:15 | [https://youtu.be/lWP48Su6cP4](https://youtu.be/lWP48Su6cP4) | OrchardCMS/OrchardCore |
 | [Extend GraphQL: Add Your Own Types and Queries](videos/graphql-extend) | 7:00 | [https://youtu.be/X6EIicxQO1Q](https://youtu.be/X6EIicxQO1Q) | OrchardCMS/OrchardCore |

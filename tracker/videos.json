@@ -6157,7 +6157,7 @@
       "src/docs/reference/modules/ReverseProxy/README.md",
       "src/docs/guides/data-protection/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 6.9,
     "words": 1028,
     "contentCommit": "",
@@ -6165,9 +6165,9 @@
     "recordedOn": "2026-11-16",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/488",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "go-to-production/v1",
+    "youtubeId": "nS5B2-u_T90",
+    "publishedOn": "2026-12-03",
     "notes": ""
   },
   {
