@@ -5964,7 +5964,7 @@
     "docs": [
       "src/docs/reference/modules/MiniProfiler/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 4.4,
     "words": 660,
     "contentCommit": "",
@@ -5972,9 +5972,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/481",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "mini-profiler/v1",
+    "youtubeId": "vKBbZ6mAe28",
+    "publishedOn": "2026-12-03",
     "notes": ""
   },
   {
