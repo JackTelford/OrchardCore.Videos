@@ -25,7 +25,32 @@
     "Orchard Core",
     "Diagnostics and Logging"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "How error pages work"
+    },
+    {
+      "time": "1:07",
+      "title": "The built-in pages"
+    },
+    {
+      "time": "1:42",
+      "title": "Replace a page in a theme"
+    },
+    {
+      "time": "2:30",
+      "title": "Replace a page in the admin"
+    },
+    {
+      "time": "3:22",
+      "title": "Order and limits"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -47,5 +72,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Diagnostics"
-  }
+  },
+  "length": "4:24"
 }
