@@ -23,7 +23,40 @@
     "Orchard Core",
     "Performance and Background Work"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:19",
+      "title": "How compression works"
+    },
+    {
+      "time": "0:52",
+      "title": "Enable the feature"
+    },
+    {
+      "time": "1:33",
+      "title": "Enable it in a recipe"
+    },
+    {
+      "time": "1:47",
+      "title": "Inside the module"
+    },
+    {
+      "time": "2:59",
+      "title": "Check the result"
+    },
+    {
+      "time": "3:36",
+      "title": "When to use it"
+    },
+    {
+      "time": "4:11",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -45,5 +78,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.ResponseCompression"
-  }
+  },
+  "length": "4:24"
 }
