@@ -35,7 +35,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Azure AI Search: Connect Your Site and Create Indexes](videos/azure-ai-search) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Azure AI Search Queries: Search From a Saved Query](videos/azure-ai-search-queries) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Azure Key Vault Configuration: Keep Settings Out of Files](videos/azure-key-vault-configuration) |  | not uploaded | OrchardCMS/OrchardCore |
-| [Background Tasks: See, Schedule and Run Them](videos/background-tasks) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Background Tasks: See, Schedule and Run Them](videos/background-tasks) | 5:01 | [https://youtu.be/u5KFn7BaXKk](https://youtu.be/u5KFn7BaXKk) | OrchardCMS/OrchardCore |
 | [Write a Background Task: Schedules, Locks and Monitoring](videos/background-tasks-developer) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Blazor: A Blazor Server Front End for Orchard Core Content](videos/blazor-cms) | 7:38 | [https://youtu.be/3-LRamRbYBc](https://youtu.be/3-LRamRbYBc) | OrchardCMS/OrchardCore |
 | [Build a Blog: Posts, Categories, Tags and a Menu](videos/build-a-blog) |  | not uploaded | OrchardCMS/OrchardCore |
