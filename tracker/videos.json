@@ -5938,14 +5938,14 @@
     "docs": [
       "src/docs/reference/modules/ResponseCompression/README.md"
     ],
-    "status": "recorded",
+    "status": "in-review",
     "estimatedMinutes": 3.7,
     "words": 548,
     "contentCommit": "",
     "recordedBy": "wipke",
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
-    "pullRequest": "",
+    "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/480",
     "release": "",
     "youtubeId": "",
     "publishedOn": "",
