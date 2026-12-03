@@ -22,7 +22,48 @@
     "Orchard Core",
     "Performance and Background Work"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "What background tasks are"
+    },
+    {
+      "time": "0:53",
+      "title": "Enable the module"
+    },
+    {
+      "time": "1:12",
+      "title": "The task list"
+    },
+    {
+      "time": "1:55",
+      "title": "Task details"
+    },
+    {
+      "time": "2:24",
+      "title": "Change a schedule"
+    },
+    {
+      "time": "3:17",
+      "title": "Run tasks on demand"
+    },
+    {
+      "time": "3:56",
+      "title": "Enable and disable tasks"
+    },
+    {
+      "time": "4:18",
+      "title": "Failures, restarts and web farms"
+    },
+    {
+      "time": "4:51",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -44,5 +85,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.BackgroundTasks"
-  }
+  },
+  "length": "5:01"
 }
