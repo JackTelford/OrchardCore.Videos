@@ -74,7 +74,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Data in Orchard Core: Databases, YesSql and Documents](videos/data-and-yessql) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Dynamic Translations: Translate Type Names and Other Site Data](videos/data-localization) | 5:39 | [https://youtu.be/E3XMB-lN80Q](https://youtu.be/E3XMB-lN80Q) | OrchardCMS/OrchardCore |
 | [Data Migrations: Create and Update Your Module's Data](videos/data-migrations) |  | not uploaded | OrchardCMS/OrchardCore |
-| [Data Pipelines: Deliver Files by Link, Email, FTP and SFTP](videos/data-pipelines-destinations) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Data Pipelines: Deliver Files by Link, Email, FTP and SFTP](videos/data-pipelines-destinations) | 6:14 | [https://youtu.be/YRxPmuRFrR8](https://youtu.be/YRxPmuRFrR8) | OrchardCMS/OrchardCore |
 | [Data Pipelines: Export Content Items to a CSV File](videos/data-pipelines-export-csv) | 6:28 | [https://youtu.be/mOWHyGh3LYg](https://youtu.be/mOWHyGh3LYg) | OrchardCMS/OrchardCore |
 | [Data Pipelines: Import Rows as Content Items](videos/data-pipelines-import) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Data Pipelines: Move and Transform Your Site's Data](videos/data-pipelines-overview) | 5:07 | [https://youtu.be/SfQpvuozDJw](https://youtu.be/SfQpvuozDJw) | OrchardCMS/OrchardCore |

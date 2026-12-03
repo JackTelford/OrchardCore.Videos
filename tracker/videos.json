@@ -5746,7 +5746,7 @@
       "src/docs/reference/modules/DataPipelines/README.md",
       "src/docs/reference/modules/DataSources/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 6.0,
     "words": 893,
     "contentCommit": "",
@@ -5754,9 +5754,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/474",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "data-pipelines-destinations/v1",
+    "youtubeId": "YRxPmuRFrR8",
+    "publishedOn": "2026-12-03",
     "notes": "External services: an FTP and an SFTP server in Docker, and a local SMTP catcher."
   },
   {
