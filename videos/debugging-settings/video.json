@@ -21,7 +21,36 @@
     "Orchard Core",
     "Diagnostics and Logging"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "How pages are built"
+    },
+    {
+      "time": "1:03",
+      "title": "Turn on shape debug information"
+    },
+    {
+      "time": "1:39",
+      "title": "Read the comments"
+    },
+    {
+      "time": "2:28",
+      "title": "Turn it off"
+    },
+    {
+      "time": "2:52",
+      "title": "Permissions and a related option"
+    },
+    {
+      "time": "3:25",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -47,5 +76,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Settings"
-  }
+  },
+  "length": "3:40"
 }
