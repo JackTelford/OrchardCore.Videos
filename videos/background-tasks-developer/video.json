@@ -24,7 +24,52 @@
     "Orchard Core",
     "Performance and Background Work"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "How background tasks run"
+    },
+    {
+      "time": "1:01",
+      "title": "Write a task"
+    },
+    {
+      "time": "1:46",
+      "title": "Describe the task"
+    },
+    {
+      "time": "2:44",
+      "title": "Register the task"
+    },
+    {
+      "time": "2:59",
+      "title": "See it in the admin"
+    },
+    {
+      "time": "3:36",
+      "title": "Atomic tasks and web farms"
+    },
+    {
+      "time": "4:22",
+      "title": "Configure the service"
+    },
+    {
+      "time": "4:45",
+      "title": "Hook into every run"
+    },
+    {
+      "time": "5:19",
+      "title": "Read the state from code"
+    },
+    {
+      "time": "6:05",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -46,5 +91,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.BackgroundTasks"
-  }
+  },
+  "length": "6:18"
 }
