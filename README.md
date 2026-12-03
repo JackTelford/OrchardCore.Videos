@@ -190,7 +190,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Write a Recipe Step](videos/recipe-step-create) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Recipes: Set Up and Update Sites From a File](videos/recipes-overview) | 4:25 | [https://youtu.be/nBSha86Fk8c](https://youtu.be/nBSha86Fk8c) | OrchardCMS/OrchardCore |
 | [Write a Recipe: Steps, Variables and Content](videos/recipes-write) | 7:05 | [https://youtu.be/hVMj_NCehak](https://youtu.be/hVMj_NCehak) | OrchardCMS/OrchardCore |
-| [Redis: Distributed Cache, Locks, Bus and Data Protection](videos/redis) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Redis: Distributed Cache, Locks, Bus and Data Protection](videos/redis) | 6:49 | [https://youtu.be/sKssHcovFW8](https://youtu.be/sKssHcovFW8) | OrchardCMS/OrchardCore |
 | [Resources: Declare and Include Scripts and Stylesheets](videos/resources-scripts-styles) | 6:03 | [https://youtu.be/Iy_tJVNDFRs](https://youtu.be/Iy_tJVNDFRs) | OrchardCMS/OrchardCore |
 | [Response Compression: Smaller Responses With Gzip and Brotli](videos/response-compression) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Roles and Permissions: Control Who Can Do What](videos/roles-and-permissions) | 5:36 | [https://youtu.be/Jz57DRQlIts](https://youtu.be/Jz57DRQlIts) | OrchardCMS/OrchardCore |

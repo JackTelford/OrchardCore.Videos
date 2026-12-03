@@ -102,5 +102,10 @@
     "pullRequest": null,
     "feature": "OrchardCore.Redis"
   },
-  "length": "6:49"
+  "length": "6:49",
+  "youtube": {
+    "id": "sKssHcovFW8",
+    "url": "https://youtu.be/sKssHcovFW8",
+    "version": "v1"
+  }
 }
