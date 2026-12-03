@@ -23,7 +23,44 @@
     "Orchard Core",
     "Performance and Background Work"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why the SignalR module"
+    },
+    {
+      "time": "0:53",
+      "title": "Three features"
+    },
+    {
+      "time": "1:34",
+      "title": "Live updates in the Media Library"
+    },
+    {
+      "time": "2:07",
+      "title": "Hosting a hub"
+    },
+    {
+      "time": "2:50",
+      "title": "Sending messages"
+    },
+    {
+      "time": "3:16",
+      "title": "Connecting from the browser"
+    },
+    {
+      "time": "3:45",
+      "title": "Scaling out"
+    },
+    {
+      "time": "4:44",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "SignalR documentation",
@@ -50,5 +87,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.SignalR"
-  }
+  },
+  "length": "5:00"
 }
