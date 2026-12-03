@@ -22,7 +22,40 @@
     "Orchard Core",
     "Diagnostics and Logging"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:19",
+      "title": "Why the Health Checks module"
+    },
+    {
+      "time": "1:00",
+      "title": "Enable the endpoint"
+    },
+    {
+      "time": "1:21",
+      "title": "Add checks"
+    },
+    {
+      "time": "2:06",
+      "title": "Read the responses"
+    },
+    {
+      "time": "2:59",
+      "title": "See a check fail"
+    },
+    {
+      "time": "3:40",
+      "title": "Monitoring and security"
+    },
+    {
+      "time": "4:15",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -44,5 +77,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.HealthChecks"
-  }
+  },
+  "length": "4:27"
 }
