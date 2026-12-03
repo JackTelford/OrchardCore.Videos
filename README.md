@@ -95,7 +95,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Shape Alternates: Customize the Display of One Type or One Item](videos/display-alternates) | 5:28 | [https://youtu.be/NNNv1RErv2k](https://youtu.be/NNNv1RErv2k) | OrchardCMS/OrchardCore |
 | [Shapes: How Orchard Core Renders a Page](videos/display-shapes) | 6:53 | [https://youtu.be/sslz8AD1bu8](https://youtu.be/sslz8AD1bu8) | OrchardCMS/OrchardCore |
 | [Docker: Run Orchard Core in a Container](videos/docker-orchard-core) | 5:04 | [https://youtu.be/pP7y62hDsN4](https://youtu.be/pP7y62hDsN4) | OrchardCMS/OrchardCore |
-| [Dynamic Cache: Cache Parts of a Page](videos/dynamic-cache) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Dynamic Cache: Cache Parts of a Page](videos/dynamic-cache) | 6:20 | [https://youtu.be/7MslkEaF1uU](https://youtu.be/7MslkEaF1uU) | OrchardCMS/OrchardCore |
 | [Elasticsearch: Search Indexes on an Elasticsearch Server](videos/elasticsearch-search) | 5:16 | [https://youtu.be/Nmv3RxGGVgk](https://youtu.be/Nmv3RxGGVgk) | OrchardCMS/OrchardCore |
 | [Azure Communication Services Email](videos/email-azure-communication-services) | 4:22 | [https://youtu.be/FOt1wX2NPRI](https://youtu.be/FOt1wX2NPRI) | OrchardCMS/OrchardCore |
 | [Send Email, SMS and Notifications From Your Module](videos/email-sms-in-code) | 6:04 | [https://youtu.be/WFYZg9GzPcE](https://youtu.be/WFYZg9GzPcE) | OrchardCMS/OrchardCore |
