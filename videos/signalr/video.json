@@ -88,5 +88,10 @@
     "pullRequest": null,
     "feature": "OrchardCore.SignalR"
   },
-  "length": "5:00"
+  "length": "5:00",
+  "youtube": {
+    "id": "G3O5Yx6s7N4",
+    "url": "https://youtu.be/G3O5Yx6s7N4",
+    "version": "v1"
+  }
 }

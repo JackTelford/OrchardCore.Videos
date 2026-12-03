@@ -5993,7 +5993,7 @@
       "src/docs/reference/modules/SignalR/README.md",
       "src/docs/reference/modules/Media/MediaGallery.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 4.7,
     "words": 710,
     "contentCommit": "",
@@ -6001,9 +6001,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/482",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "signalr/v1",
+    "youtubeId": "G3O5Yx6s7N4",
+    "publishedOn": "2026-12-03",
     "notes": "External service: Redis in Docker for the backplane; the Azure SignalR Service only in words."
   },
   {
