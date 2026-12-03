@@ -5964,14 +5964,14 @@
     "docs": [
       "src/docs/reference/modules/MiniProfiler/README.md"
     ],
-    "status": "content-ready",
+    "status": "in-review",
     "estimatedMinutes": 4.4,
     "words": 660,
     "contentCommit": "",
-    "recordedBy": "",
-    "recordedOn": "",
+    "recordedBy": "wipke",
+    "recordedOn": "2026-11-17",
     "reviewedBy": "",
-    "pullRequest": "",
+    "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/481",
     "release": "",
     "youtubeId": "",
     "publishedOn": "",

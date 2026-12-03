@@ -23,7 +23,52 @@
     "Orchard Core",
     "Performance and Background Work"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "What the Mini Profiler records"
+    },
+    {
+      "time": "0:54",
+      "title": "Enable the feature"
+    },
+    {
+      "time": "1:17",
+      "title": "Choose who sees the widget"
+    },
+    {
+      "time": "1:45",
+      "title": "Read a profile"
+    },
+    {
+      "time": "2:29",
+      "title": "Duplicates, errors and gaps"
+    },
+    {
+      "time": "3:00",
+      "title": "The widget in the admin"
+    },
+    {
+      "time": "3:15",
+      "title": "Configure and secure it"
+    },
+    {
+      "time": "3:53",
+      "title": "Add your own steps"
+    },
+    {
+      "time": "4:12",
+      "title": "When something is missing"
+    },
+    {
+      "time": "4:30",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -45,5 +90,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.MiniProfiler"
-  }
+  },
+  "length": "4:43"
 }
