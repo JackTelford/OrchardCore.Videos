@@ -141,7 +141,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Localize a Module: Strings, Plurals and Extraction](videos/localization-in-modules) | 6:34 | [https://youtu.be/Vm9EqEN3KBI](https://youtu.be/Vm9EqEN3KBI) | OrchardCMS/OrchardCore |
 | [JavaScript Localization: Translate Strings in Scripts](videos/localization-javascript) | 3:55 | [https://youtu.be/SpnB7HcfK2o](https://youtu.be/SpnB7HcfK2o) | OrchardCMS/OrchardCore |
 | [Translate the UI: Install and Write PO Files](videos/localization-po-files) | 5:38 | [https://youtu.be/R6A3lFB5wyA](https://youtu.be/R6A3lFB5wyA) | OrchardCMS/OrchardCore |
-| [Logging: Configure NLog and Serilog](videos/logging) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Logging: Configure NLog and Serilog](videos/logging) | 5:37 | [https://youtu.be/kclc-oFjYQA](https://youtu.be/kclc-oFjYQA) | OrchardCMS/OrchardCore |
 | [Lucene Query Syntax: Write Precise Search Queries](videos/lucene-query-syntax) | 5:11 | [https://youtu.be/Q7wsGKFBbMw](https://youtu.be/Q7wsGKFBbMw) | OrchardCMS/OrchardCore |
 | [Lucene: Full-Text Search With No External Service](videos/lucene-search) | 5:28 | [https://youtu.be/RLkyujWEYRY](https://youtu.be/RLkyujWEYRY) | OrchardCMS/OrchardCore |
 | [Amazon S3 Media Storage: Keep Media in an S3 Bucket](videos/media-amazon-s3) | 6:14 | [https://youtu.be/Y-kcW6Njz18](https://youtu.be/Y-kcW6Njz18) | OrchardCMS/OrchardCore |
