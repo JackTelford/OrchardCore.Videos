@@ -24,7 +24,40 @@
     "Orchard Core",
     "Hosting and Production"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Configuration sections"
+    },
+    {
+      "time": "1:23",
+      "title": "Environment variables"
+    },
+    {
+      "time": "2:14",
+      "title": "Which value wins"
+    },
+    {
+      "time": "3:22",
+      "title": "Tenant configuration"
+    },
+    {
+      "time": "5:14",
+      "title": "One database for every tenant"
+    },
+    {
+      "time": "6:02",
+      "title": "Configuration in your module"
+    },
+    {
+      "time": "6:46",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation: Configuration",
@@ -51,5 +84,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "topic:Configuration"
-  }
+  },
+  "length": "6:58"
 }
