@@ -22,7 +22,36 @@
     "Orchard Core",
     "Hosting and Production"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:19",
+      "title": "Settings in a vault"
+    },
+    {
+      "time": "1:05",
+      "title": "Add the provider"
+    },
+    {
+      "time": "1:35",
+      "title": "Configure the vault"
+    },
+    {
+      "time": "2:33",
+      "title": "Choose the credential"
+    },
+    {
+      "time": "3:06",
+      "title": "Name the secrets"
+    },
+    {
+      "time": "3:51",
+      "title": "In short"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -44,5 +73,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Configuration.KeyVault"
-  }
+  },
+  "length": "4:18"
 }
