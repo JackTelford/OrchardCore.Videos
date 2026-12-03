@@ -21,7 +21,40 @@
     "Orchard Core",
     "Data Pipelines"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "What a data source is"
+    },
+    {
+      "time": "1:01",
+      "title": "What consumers see"
+    },
+    {
+      "time": "2:00",
+      "title": "Build a data source"
+    },
+    {
+      "time": "3:42",
+      "title": "Register it"
+    },
+    {
+      "time": "4:11",
+      "title": "Implement IDataSource"
+    },
+    {
+      "time": "4:57",
+      "title": "Going further"
+    },
+    {
+      "time": "5:31",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation: Data Sources",
@@ -48,5 +81,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.DataPipelines.Core"
-  }
+  },
+  "length": "5:47"
 }
