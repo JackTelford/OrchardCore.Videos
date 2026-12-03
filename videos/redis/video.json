@@ -24,7 +24,52 @@
     "Orchard Core",
     "Performance and Background Work"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why Redis"
+    },
+    {
+      "time": "0:44",
+      "title": "Connect to Redis"
+    },
+    {
+      "time": "1:39",
+      "title": "Enable the features"
+    },
+    {
+      "time": "2:34",
+      "title": "Check the connection"
+    },
+    {
+      "time": "3:20",
+      "title": "Redis Cache"
+    },
+    {
+      "time": "3:48",
+      "title": "Redis Bus"
+    },
+    {
+      "time": "4:19",
+      "title": "Redis Lock"
+    },
+    {
+      "time": "5:09",
+      "title": "Data protection"
+    },
+    {
+      "time": "5:55",
+      "title": "Redis in your module"
+    },
+    {
+      "time": "6:37",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Redis documentation",
@@ -56,5 +101,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Redis"
-  }
+  },
+  "length": "6:49"
 }
