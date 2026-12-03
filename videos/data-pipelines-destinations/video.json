@@ -23,7 +23,48 @@
     "Orchard Core",
     "Data Pipelines"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "What a destination does"
+    },
+    {
+      "time": "0:55",
+      "title": "Enable the upload features"
+    },
+    {
+      "time": "1:18",
+      "title": "Share a download link"
+    },
+    {
+      "time": "2:11",
+      "title": "Send by email"
+    },
+    {
+      "time": "3:00",
+      "title": "Upload to an FTP server"
+    },
+    {
+      "time": "3:59",
+      "title": "Upload to an SFTP server"
+    },
+    {
+      "time": "4:44",
+      "title": "Publish and run"
+    },
+    {
+      "time": "5:36",
+      "title": "Check the shared links"
+    },
+    {
+      "time": "6:01",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation: Data Pipelines",
@@ -50,5 +91,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.DataPipelines"
-  }
+  },
+  "length": "6:14"
 }
