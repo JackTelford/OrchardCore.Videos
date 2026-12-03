@@ -27,7 +27,48 @@
     "Orchard Core",
     "Diagnostics and Logging"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "What it collects"
+    },
+    {
+      "time": "1:12",
+      "title": "Enabling it"
+    },
+    {
+      "time": "2:00",
+      "title": "Trying it"
+    },
+    {
+      "time": "2:36",
+      "title": "Traces"
+    },
+    {
+      "time": "3:43",
+      "title": "Metrics"
+    },
+    {
+      "time": "4:12",
+      "title": "Logs"
+    },
+    {
+      "time": "4:47",
+      "title": "Configuring it"
+    },
+    {
+      "time": "5:55",
+      "title": "Extending it"
+    },
+    {
+      "time": "6:28",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
