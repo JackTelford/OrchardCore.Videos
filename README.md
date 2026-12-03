@@ -176,7 +176,7 @@ to make a video again, or to change how it appears on YouTube.
 | [OpenID Connect Signing and Encryption Keys as Secrets](videos/openid-secrets) | 4:19 | [https://youtu.be/-jL4PsIxIfk](https://youtu.be/-jL4PsIxIfk) | OrchardCMS/OrchardCore |
 | [OpenID Connect Server: Flows, Endpoints and Keys](videos/openid-server-settings) | 6:58 | [https://youtu.be/j2K9WDfZBNs](https://youtu.be/j2K9WDfZBNs) | OrchardCMS/OrchardCore |
 | [OpenID Connect Token Validation: Protect Your APIs](videos/openid-token-validation) | 5:15 | [https://youtu.be/7FoqN91h4fE](https://youtu.be/7FoqN91h4fE) | OrchardCMS/OrchardCore |
-| [OpenTelemetry: Traces, Metrics and Logs for Each Tenant](videos/opentelemetry) |  | not uploaded | OrchardCMS/OrchardCore |
+| [OpenTelemetry: Traces, Metrics and Logs for Each Tenant](videos/opentelemetry) | 6:40 | [https://youtu.be/ITonRQ3gOR0](https://youtu.be/ITonRQ3gOR0) | OrchardCMS/OrchardCore |
 | [Orchard Core: What It Is and What You Can Build](videos/orchard-core-overview) | 6:06 | [https://youtu.be/2LDUXKVdbrU](https://youtu.be/2LDUXKVdbrU) | OrchardCMS/OrchardCore |
 | [Permissions: Declare Them and Check Them in Your Module](videos/permissions-create) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Placement: Decide Where Parts and Fields Appear](videos/placement-files) | 6:41 | [https://youtu.be/Sl51Xv2lO-E](https://youtu.be/Sl51Xv2lO-E) | OrchardCMS/OrchardCore |

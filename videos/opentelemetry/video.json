@@ -91,5 +91,10 @@
     "pullRequest": null,
     "feature": "OrchardCore.OpenTelemetry"
   },
-  "length": "6:40"
+  "length": "6:40",
+  "youtube": {
+    "id": "ITonRQ3gOR0",
+    "url": "https://youtu.be/ITonRQ3gOR0",
+    "version": "v1"
+  }
 }
