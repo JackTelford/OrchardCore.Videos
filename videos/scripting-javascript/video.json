@@ -23,7 +23,44 @@
     "Orchard Core",
     "Extending Orchard Core"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "How a script runs"
+    },
+    {
+      "time": "0:49",
+      "title": "Scripts in a recipe"
+    },
+    {
+      "time": "1:26",
+      "title": "Scripts in a workflow"
+    },
+    {
+      "time": "2:17",
+      "title": "Methods a script can call"
+    },
+    {
+      "time": "2:58",
+      "title": "Add your own method"
+    },
+    {
+      "time": "3:45",
+      "title": "Evaluate a script from C#"
+    },
+    {
+      "time": "4:20",
+      "title": "Limits and errors"
+    },
+    {
+      "time": "5:08",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -45,5 +82,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Scripting"
-  }
+  },
+  "length": "5:23"
 }
