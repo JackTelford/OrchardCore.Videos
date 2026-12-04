@@ -24,7 +24,44 @@
     "Orchard Core",
     "Hosting and Production"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:19",
+      "title": "Documents and indexes"
+    },
+    {
+      "time": "1:40",
+      "title": "The session"
+    },
+    {
+      "time": "2:41",
+      "title": "Choosing a database"
+    },
+    {
+      "time": "4:07",
+      "title": "SQLite"
+    },
+    {
+      "time": "4:38",
+      "title": "YesSql options"
+    },
+    {
+      "time": "5:45",
+      "title": "Table names"
+    },
+    {
+      "time": "6:20",
+      "title": "Running SQL"
+    },
+    {
+      "time": "7:10",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation: Data",
@@ -56,5 +93,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "topic:Data"
-  }
+  },
+  "length": "7:23"
 }
