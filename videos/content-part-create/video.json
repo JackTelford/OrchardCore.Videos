@@ -91,5 +91,10 @@
     "pullRequest": null,
     "feature": "topic:ContentParts"
   },
-  "length": "6:37"
+  "length": "6:37",
+  "youtube": {
+    "id": "HGpQ5-i4Dz4",
+    "url": "https://youtu.be/HGpQ5-i4Dz4",
+    "version": "v1"
+  }
 }
