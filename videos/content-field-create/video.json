@@ -21,7 +21,48 @@
     "Orchard Core",
     "Extending Orchard Core"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "What a field is"
+    },
+    {
+      "time": "1:03",
+      "title": "The field class"
+    },
+    {
+      "time": "1:37",
+      "title": "The display driver"
+    },
+    {
+      "time": "2:41",
+      "title": "The views"
+    },
+    {
+      "time": "3:27",
+      "title": "The settings"
+    },
+    {
+      "time": "4:12",
+      "title": "Registration"
+    },
+    {
+      "time": "4:46",
+      "title": "Editors and display modes"
+    },
+    {
+      "time": "5:31",
+      "title": "The field in the admin"
+    },
+    {
+      "time": "6:58",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -43,5 +84,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.ContentFields"
-  }
+  },
+  "length": "7:12"
 }
