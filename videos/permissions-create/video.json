@@ -21,7 +21,36 @@
     "Orchard Core",
     "Extending Orchard Core"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "What a permission is"
+    },
+    {
+      "time": "0:54",
+      "title": "Declare a permission"
+    },
+    {
+      "time": "2:07",
+      "title": "Provide your permissions"
+    },
+    {
+      "time": "3:09",
+      "title": "See them in the roles editor"
+    },
+    {
+      "time": "4:02",
+      "title": "Check a permission"
+    },
+    {
+      "time": "4:49",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation: Roles",
@@ -48,5 +77,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Roles"
-  }
+  },
+  "length": "5:01"
 }
