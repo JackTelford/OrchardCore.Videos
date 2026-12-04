@@ -6465,7 +6465,7 @@
     "docs": [
       "src/docs/reference/modules/Settings/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 5.6,
     "words": 833,
     "contentCommit": "",
@@ -6473,9 +6473,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/498",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "site-settings-create/v1",
+    "youtubeId": "ymTNJVPvY6w",
+    "publishedOn": "2026-12-04",
     "notes": ""
   },
   {

@@ -218,7 +218,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Shortcode Templates: Write Your Own Shortcodes With Liquid](videos/shortcode-templates) | 4:52 | [https://youtu.be/eTiX2f5VdqI](https://youtu.be/eTiX2f5VdqI) | OrchardCMS/OrchardCore |
 | [Shortcodes: Embed Images and Links in Your Text](videos/shortcodes-built-in) | 3:60 | [https://youtu.be/fCV1jBAnXmE](https://youtu.be/fCV1jBAnXmE) | OrchardCMS/OrchardCore |
 | [SignalR: Real-Time Updates and Backplanes](videos/signalr) | 5:00 | [https://youtu.be/G3O5Yx6s7N4](https://youtu.be/G3O5Yx6s7N4) | OrchardCMS/OrchardCore |
-| [Add Site Settings to Your Module](videos/site-settings-create) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Add Site Settings to Your Module](videos/site-settings-create) | 5:37 | [https://youtu.be/ymTNJVPvY6w](https://youtu.be/ymTNJVPvY6w) | OrchardCMS/OrchardCore |
 | [Site Settings: Name, Time Zone, Page Size and More](videos/site-settings-general) | 5:26 | [https://youtu.be/6jg2SpIKvVY](https://youtu.be/6jg2SpIKvVY) | OrchardCMS/OrchardCore |
 | [Sitemaps: Help Search Engines Find Your Pages](videos/sitemaps-create) | 6:23 | [https://youtu.be/qysbJTqgEzY](https://youtu.be/qysbJTqgEzY) | OrchardCMS/OrchardCore |
 | [Sitemap Indexes and the Sitemaps Cache](videos/sitemaps-indexes-and-cache) | 4:26 | [https://youtu.be/-UlSXMG0xPs](https://youtu.be/-UlSXMG0xPs) | OrchardCMS/OrchardCore |
