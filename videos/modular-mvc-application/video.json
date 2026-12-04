@@ -85,5 +85,10 @@
     "pullRequest": null,
     "feature": "guide:guides/create-modular-application-mvc"
   },
-  "length": "6:27"
+  "length": "6:27",
+  "youtube": {
+    "id": "gyZdMLq3orU",
+    "url": "https://youtu.be/gyZdMLq3orU",
+    "version": "v1"
+  }
 }
