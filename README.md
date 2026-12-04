@@ -165,7 +165,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Microsoft Entra ID: Sign In With Work Accounts](videos/microsoft-entra-id-login) | 6:19 | [https://youtu.be/OXEUydnCudc](https://youtu.be/OXEUydnCudc) | OrchardCMS/OrchardCore |
 | [Mini Profiler: Find What Makes a Page Slow](videos/mini-profiler) | 4:43 | [https://youtu.be/vKBbZ6mAe28](https://youtu.be/vKBbZ6mAe28) | OrchardCMS/OrchardCore |
 | [A Modular ASP.NET Core MVC Application With Orchard Core](videos/modular-mvc-application) |  | not uploaded | OrchardCMS/OrchardCore |
-| [Create a Module: Your First Orchard Core Module](videos/module-create) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Create a Module: Your First Orchard Core Module](videos/module-create) | 6:23 | [https://youtu.be/1Rnf38zX_ec](https://youtu.be/1Rnf38zX_ec) | OrchardCMS/OrchardCore |
 | [Navigation in Themes: Render Menus, Breadcrumbs and Pagers](videos/navigation-in-themes) | 5:55 | [https://youtu.be/AVmhUepSEgQ](https://youtu.be/AVmhUepSEgQ) | OrchardCMS/OrchardCore |
 | [Notifications: Keep Users Informed in the Admin, by Email and SMS](videos/notifications) | 5:40 | [https://youtu.be/NQt6iotuW8Y](https://youtu.be/NQt6iotuW8Y) | OrchardCMS/OrchardCore |
 | [OpenAPI: Document Your APIs With Swagger, ReDoc and Scalar](videos/openapi-docs) | 5:29 | [https://youtu.be/Lg82OCVQEfA](https://youtu.be/Lg82OCVQEfA) | OrchardCMS/OrchardCore |

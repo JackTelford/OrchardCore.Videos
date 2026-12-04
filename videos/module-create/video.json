@@ -92,5 +92,10 @@
     "pullRequest": null,
     "feature": "guide:guides/create-install-custom-module"
   },
-  "length": "6:23"
+  "length": "6:23",
+  "youtube": {
+    "id": "1Rnf38zX_ec",
+    "url": "https://youtu.be/1Rnf38zX_ec",
+    "version": "v1"
+  }
 }
