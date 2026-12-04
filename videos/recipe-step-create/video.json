@@ -22,7 +22,48 @@
     "Orchard Core",
     "Extending Orchard Core"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "What a recipe step is"
+    },
+    {
+      "time": "0:57",
+      "title": "The step handler"
+    },
+    {
+      "time": "1:51",
+      "title": "Read the step"
+    },
+    {
+      "time": "2:22",
+      "title": "Register the handler"
+    },
+    {
+      "time": "3:01",
+      "title": "Use the step in a recipe"
+    },
+    {
+      "time": "3:30",
+      "title": "Report problems"
+    },
+    {
+      "time": "4:22",
+      "title": "More than one step name"
+    },
+    {
+      "time": "4:39",
+      "title": "Writing a recipe step"
+    },
+    {
+      "time": "5:06",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -44,5 +85,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Recipes"
-  }
+  },
+  "length": "5:18"
 }

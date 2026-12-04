@@ -6570,14 +6570,14 @@
     "docs": [
       "src/docs/reference/modules/Recipes/README.md"
     ],
-    "status": "content-ready",
+    "status": "in-review",
     "estimatedMinutes": 5.2,
     "words": 786,
     "contentCommit": "",
-    "recordedBy": "",
-    "recordedOn": "",
+    "recordedBy": "wipke",
+    "recordedOn": "2026-11-17",
     "reviewedBy": "",
-    "pullRequest": "",
+    "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/501",
     "release": "",
     "youtubeId": "",
     "publishedOn": "",
