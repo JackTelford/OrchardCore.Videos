@@ -23,7 +23,32 @@
     "Orchard Core",
     "Extending Orchard Core"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:18",
+      "title": "Why the project file"
+    },
+    {
+      "time": "0:47",
+      "title": "Declare a module"
+    },
+    {
+      "time": "1:51",
+      "title": "Features and themes"
+    },
+    {
+      "time": "2:58",
+      "title": "Remove Manifest.cs, then build"
+    },
+    {
+      "time": "4:15",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -45,5 +70,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "guide:guides/leverage-csproj-meta-info"
-  }
+  },
+  "length": "4:29"
 }
