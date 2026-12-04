@@ -6596,7 +6596,7 @@
     "docs": [
       "src/docs/reference/modules/Deployment/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 5.7,
     "words": 858,
     "contentCommit": "",
@@ -6604,9 +6604,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/502",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "deployment-step-create/v1",
+    "youtubeId": "gVsqRULJGHc",
+    "publishedOn": "2026-12-04",
     "notes": ""
   },
   {

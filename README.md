@@ -89,7 +89,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Deployment: Move Configuration and Content Between Sites](videos/deployment-overview) | 4:37 | [https://youtu.be/FdvZOOeoi9A](https://youtu.be/FdvZOOeoi9A) | OrchardCMS/OrchardCore |
 | [Deployment Plans: Choose What to Export](videos/deployment-plans) | 5:33 | [https://youtu.be/IdScRa614tg](https://youtu.be/IdScRa614tg) | OrchardCMS/OrchardCore |
 | [Remote Deployment: Send a Plan Straight to Another Site](videos/deployment-remote) | 6:08 | [https://youtu.be/SWhrx2FB9bM](https://youtu.be/SWhrx2FB9bM) | OrchardCMS/OrchardCore |
-| [Write a Deployment Step](videos/deployment-step-create) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Write a Deployment Step](videos/deployment-step-create) | 6:03 | [https://youtu.be/gVsqRULJGHc](https://youtu.be/gVsqRULJGHc) | OrchardCMS/OrchardCore |
 | [Development Tools: Preview Packages and Local NuGet Feeds](videos/development-tools) | 4:47 | [https://youtu.be/wUvs6BXgksc](https://youtu.be/wUvs6BXgksc) | OrchardCMS/OrchardCore |
 | [Error Pages: Customize Not Found and Error Pages](videos/diagnostics-error-pages) | 4:24 | [https://youtu.be/f173AUT0wJM](https://youtu.be/f173AUT0wJM) | OrchardCMS/OrchardCore |
 | [Shape Alternates: Customize the Display of One Type or One Item](videos/display-alternates) | 5:28 | [https://youtu.be/NNNv1RErv2k](https://youtu.be/NNNv1RErv2k) | OrchardCMS/OrchardCore |
