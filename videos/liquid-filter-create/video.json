@@ -23,7 +23,40 @@
     "Orchard Core",
     "Extending Orchard Core"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "How a filter works"
+    },
+    {
+      "time": "0:46",
+      "title": "A filter in one line"
+    },
+    {
+      "time": "1:22",
+      "title": "A filter that needs services"
+    },
+    {
+      "time": "2:20",
+      "title": "What a filter returns"
+    },
+    {
+      "time": "2:59",
+      "title": "Using the filters"
+    },
+    {
+      "time": "3:45",
+      "title": "More from the same builder"
+    },
+    {
+      "time": "4:01",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -45,5 +78,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Liquid"
-  }
+  },
+  "length": "4:16"
 }
