@@ -85,5 +85,10 @@
     "pullRequest": null,
     "feature": "OrchardCore.ContentFields"
   },
-  "length": "7:12"
+  "length": "7:12",
+  "youtube": {
+    "id": "iC5NxHSDZdE",
+    "url": "https://youtu.be/iC5NxHSDZdE",
+    "version": "v1"
+  }
 }
