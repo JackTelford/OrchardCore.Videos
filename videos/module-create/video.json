@@ -23,7 +23,48 @@
     "Orchard Core",
     "Extending Orchard Core"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "What a module is"
+    },
+    {
+      "time": "1:03",
+      "title": "Create the module"
+    },
+    {
+      "time": "2:20",
+      "title": "Describe the module"
+    },
+    {
+      "time": "3:14",
+      "title": "Install the module"
+    },
+    {
+      "time": "4:11",
+      "title": "Enable the module"
+    },
+    {
+      "time": "5:07",
+      "title": "See it run"
+    },
+    {
+      "time": "5:25",
+      "title": "Enable it from a recipe"
+    },
+    {
+      "time": "5:44",
+      "title": "When the module is missing"
+    },
+    {
+      "time": "6:10",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation: Create and install a custom module",
@@ -50,5 +91,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "guide:guides/create-install-custom-module"
-  }
+  },
+  "length": "6:23"
 }
