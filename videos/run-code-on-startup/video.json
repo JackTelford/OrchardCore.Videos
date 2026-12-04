@@ -86,5 +86,10 @@
     "pullRequest": null,
     "feature": "guide:guides/run-code-on-startup"
   },
-  "length": "4:45"
+  "length": "4:45",
+  "youtube": {
+    "id": "ApdrXTwNc5s",
+    "url": "https://youtu.be/ApdrXTwNc5s",
+    "version": "v1"
+  }
 }

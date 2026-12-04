@@ -196,7 +196,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Roles and Permissions: Control Who Can Do What](videos/roles-and-permissions) | 5:36 | [https://youtu.be/Jz57DRQlIts](https://youtu.be/Jz57DRQlIts) | OrchardCMS/OrchardCore |
 | [Content Permissions: By Content Type and by Owner](videos/roles-content-permissions) | 5:39 | [https://youtu.be/dm2dLVWDg08](https://youtu.be/dm2dLVWDg08) | OrchardCMS/OrchardCore |
 | [Rules: Conditions That Decide When a Layer Shows](videos/rules-conditions) | 5:39 | [https://youtu.be/hBkhnyMqNW8](https://youtu.be/hBkhnyMqNW8) | OrchardCMS/OrchardCore |
-| [Run Code When a Tenant Starts](videos/run-code-on-startup) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Run Code When a Tenant Starts](videos/run-code-on-startup) | 4:45 | [https://youtu.be/ApdrXTwNc5s](https://youtu.be/ApdrXTwNc5s) | OrchardCMS/OrchardCore |
 | [Scripting: JavaScript in Workflows and Recipes](videos/scripting-javascript) | 5:23 | [https://youtu.be/iQoWH7hFu9Y](https://youtu.be/iQoWH7hFu9Y) | OrchardCMS/OrchardCore |
 | [Search: Add Site Search to Your Site](videos/search-overview) | 5:07 | [https://youtu.be/73AR8SVjZYQ](https://youtu.be/73AR8SVjZYQ) | OrchardCMS/OrchardCore |
 | [Site Search Settings: Index, Fields and Results Page](videos/search-settings) | 4:13 | [https://youtu.be/d3WzdaAHEw0](https://youtu.be/d3WzdaAHEw0) | OrchardCMS/OrchardCore |
