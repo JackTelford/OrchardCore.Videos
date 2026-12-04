@@ -6648,7 +6648,7 @@
     "docs": [
       "src/docs/reference/modules/Liquid/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 3.9,
     "words": 589,
     "contentCommit": "",
@@ -6656,9 +6656,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/504",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "liquid-filter-create/v1",
+    "youtubeId": "kxuKS2Eegeg",
+    "publishedOn": "2026-12-04",
     "notes": ""
   },
   {
