@@ -24,7 +24,40 @@
     "Orchard Core",
     "Hosting and Production"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:19",
+      "title": "Why the keys matter"
+    },
+    {
+      "time": "1:29",
+      "title": "Where the keys can live"
+    },
+    {
+      "time": "2:04",
+      "title": "Enable a key store"
+    },
+    {
+      "time": "2:50",
+      "title": "Azure Blob Storage"
+    },
+    {
+      "time": "4:05",
+      "title": "Redis"
+    },
+    {
+      "time": "5:10",
+      "title": "Check the result"
+    },
+    {
+      "time": "5:41",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation: Data Protection in Orchard Core",
@@ -56,5 +89,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.DataProtection.Azure"
-  }
+  },
+  "length": "5:54"
 }
