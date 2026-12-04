@@ -80,7 +80,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Data Pipelines: Move and Transform Your Site's Data](videos/data-pipelines-overview) | 5:07 | [https://youtu.be/SfQpvuozDJw](https://youtu.be/SfQpvuozDJw) | OrchardCMS/OrchardCore |
 | [Data Pipelines: Schedule Runs and Read the History](videos/data-pipelines-schedule-history) | 4:25 | [https://youtu.be/_guef8lw1v4](https://youtu.be/_guef8lw1v4) | OrchardCMS/OrchardCore |
 | [Data Pipelines and Workflows: Run a Pipeline From a Workflow](videos/data-pipelines-workflows) |  | not uploaded | OrchardCMS/OrchardCore |
-| [Data Protection Keys: Share Them Across Servers](videos/data-protection) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Data Protection Keys: Share Them Across Servers](videos/data-protection) | 5:54 | [https://youtu.be/Z-nS-gUqUFI](https://youtu.be/Z-nS-gUqUFI) | OrchardCMS/OrchardCore |
 | [Data Sources: Expose Your Module's Data to Pipelines](videos/data-sources-developer) | 5:47 | [https://youtu.be/YEozKEzJfz0](https://youtu.be/YEozKEzJfz0) | OrchardCMS/OrchardCore |
 | [Debugging Settings: Find the Template Behind Any Part of a Page](videos/debugging-settings) | 3:40 | [https://youtu.be/FX6WE3WQqKU](https://youtu.be/FX6WE3WQqKU) | OrchardCMS/OrchardCore |
 | [Decoupled CMS: Razor Pages With Orchard Core Content](videos/decoupled-cms) | 7:22 | [https://youtu.be/vM_i1tQ175A](https://youtu.be/vM_i1tQ175A) | OrchardCMS/OrchardCore |
