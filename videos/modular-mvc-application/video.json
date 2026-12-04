@@ -25,7 +25,44 @@
     "Orchard Core",
     "Extending Orchard Core"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:19",
+      "title": "What you build"
+    },
+    {
+      "time": "1:08",
+      "title": "Create the projects"
+    },
+    {
+      "time": "2:17",
+      "title": "The web application"
+    },
+    {
+      "time": "2:50",
+      "title": "The module"
+    },
+    {
+      "time": "3:54",
+      "title": "How Orchard Core finds the module"
+    },
+    {
+      "time": "4:32",
+      "title": "Run the application"
+    },
+    {
+      "time": "5:03",
+      "title": "A route for the home page"
+    },
+    {
+      "time": "6:13",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -47,5 +84,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "guide:guides/create-modular-application-mvc"
-  }
+  },
+  "length": "6:27"
 }
