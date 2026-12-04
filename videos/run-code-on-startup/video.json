@@ -26,7 +26,44 @@
     "Orchard Core",
     "Extending Orchard Core"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "When a tenant starts"
+    },
+    {
+      "time": "1:02",
+      "title": "Write a handler"
+    },
+    {
+      "time": "1:48",
+      "title": "Register the handler"
+    },
+    {
+      "time": "2:06",
+      "title": "The order of the events"
+    },
+    {
+      "time": "2:53",
+      "title": "Run it"
+    },
+    {
+      "time": "3:25",
+      "title": "Stopping and removing"
+    },
+    {
+      "time": "4:03",
+      "title": "Write handlers with care"
+    },
+    {
+      "time": "4:33",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -48,5 +85,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "guide:guides/run-code-on-startup"
-  }
+  },
+  "length": "4:45"
 }
