@@ -22,7 +22,44 @@
     "Orchard Core",
     "Extending Orchard Core"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:18",
+      "title": "What an activity is"
+    },
+    {
+      "time": "0:59",
+      "title": "The activity class"
+    },
+    {
+      "time": "2:07",
+      "title": "The editor"
+    },
+    {
+      "time": "3:16",
+      "title": "Settings with expressions"
+    },
+    {
+      "time": "3:48",
+      "title": "Registering the activity"
+    },
+    {
+      "time": "4:24",
+      "title": "In the designer"
+    },
+    {
+      "time": "5:44",
+      "title": "Event activities"
+    },
+    {
+      "time": "6:20",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -44,5 +81,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Workflows"
-  }
+  },
+  "length": "6:34"
 }
