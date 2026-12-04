@@ -178,7 +178,7 @@ to make a video again, or to change how it appears on YouTube.
 | [OpenID Connect Token Validation: Protect Your APIs](videos/openid-token-validation) | 5:15 | [https://youtu.be/7FoqN91h4fE](https://youtu.be/7FoqN91h4fE) | OrchardCMS/OrchardCore |
 | [OpenTelemetry: Traces, Metrics and Logs for Each Tenant](videos/opentelemetry) | 6:40 | [https://youtu.be/ITonRQ3gOR0](https://youtu.be/ITonRQ3gOR0) | OrchardCMS/OrchardCore |
 | [Orchard Core: What It Is and What You Can Build](videos/orchard-core-overview) | 6:06 | [https://youtu.be/2LDUXKVdbrU](https://youtu.be/2LDUXKVdbrU) | OrchardCMS/OrchardCore |
-| [Permissions: Declare Them and Check Them in Your Module](videos/permissions-create) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Permissions: Declare Them and Check Them in Your Module](videos/permissions-create) | 5:01 | [https://youtu.be/Agv3a67CId4](https://youtu.be/Agv3a67CId4) | OrchardCMS/OrchardCore |
 | [Placement: Decide Where Parts and Fields Appear](videos/placement-files) | 6:41 | [https://youtu.be/Sl51Xv2lO-E](https://youtu.be/Sl51Xv2lO-E) | OrchardCMS/OrchardCore |
 | [Placements Module: Edit Placement From the Admin](videos/placements-admin) | 4:39 | [https://youtu.be/G1T_-wch6gE](https://youtu.be/G1T_-wch6gE) | OrchardCMS/OrchardCore |
 | [Publish Later and Archive Later: Schedule Your Content](videos/publish-later-archive-later) | 4:31 | [https://youtu.be/_s-RUUfGr_o](https://youtu.be/_s-RUUfGr_o) | OrchardCMS/OrchardCore |
