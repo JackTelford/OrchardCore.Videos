@@ -6726,7 +6726,7 @@
     "docs": [
       "src/docs/guides/leverage-csproj-meta-info/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 3.7,
     "words": 554,
     "contentCommit": "",
@@ -6734,9 +6734,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/507",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "csproj-module-metadata/v1",
+    "youtubeId": "YSItej8Z2Ys",
+    "publishedOn": "2026-12-04",
     "notes": ""
   },
   {

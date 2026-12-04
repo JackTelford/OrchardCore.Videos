@@ -71,5 +71,10 @@
     "pullRequest": null,
     "feature": "guide:guides/leverage-csproj-meta-info"
   },
-  "length": "4:29"
+  "length": "4:29",
+  "youtube": {
+    "id": "YSItej8Z2Ys",
+    "url": "https://youtu.be/YSItej8Z2Ys",
+    "version": "v1"
+  }
 }
