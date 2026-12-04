@@ -6491,7 +6491,7 @@
     "docs": [
       "src/docs/guides/add-admin-menu/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 4.5,
     "words": 674,
     "contentCommit": "",
@@ -6499,9 +6499,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/499",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "admin-menu-add/v1",
+    "youtubeId": "M-nks_E-LUM",
+    "publishedOn": "2026-12-04",
     "notes": ""
   },
   {
