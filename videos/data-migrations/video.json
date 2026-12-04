@@ -22,7 +22,52 @@
     "Orchard Core",
     "Extending Orchard Core"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:19",
+      "title": "Why data migrations"
+    },
+    {
+      "time": "0:51",
+      "title": "The migration class"
+    },
+    {
+      "time": "2:09",
+      "title": "Register the migration"
+    },
+    {
+      "time": "2:50",
+      "title": "See a migration run"
+    },
+    {
+      "time": "3:33",
+      "title": "Change content definitions"
+    },
+    {
+      "time": "4:04",
+      "title": "Create index tables"
+    },
+    {
+      "time": "4:38",
+      "title": "Run a recipe"
+    },
+    {
+      "time": "5:03",
+      "title": "Update existing content"
+    },
+    {
+      "time": "5:18",
+      "title": "Rules to keep"
+    },
+    {
+      "time": "6:01",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -44,5 +89,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "topic:Migrations"
-  }
+  },
+  "length": "6:13"
 }
