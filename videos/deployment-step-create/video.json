@@ -25,7 +25,44 @@
     "Orchard Core",
     "Extending Orchard Core"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "How a deployment step works"
+    },
+    {
+      "time": "0:51",
+      "title": "The step"
+    },
+    {
+      "time": "1:56",
+      "title": "The source"
+    },
+    {
+      "time": "2:39",
+      "title": "The editor"
+    },
+    {
+      "time": "3:40",
+      "title": "Registration"
+    },
+    {
+      "time": "4:16",
+      "title": "The step in a plan"
+    },
+    {
+      "time": "5:12",
+      "title": "The package"
+    },
+    {
+      "time": "5:53",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -47,5 +84,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Deployment"
-  }
+  },
+  "length": "6:03"
 }
