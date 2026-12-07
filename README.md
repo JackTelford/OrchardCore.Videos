@@ -224,7 +224,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Sitemap Indexes and the Sitemaps Cache](videos/sitemaps-indexes-and-cache) | 4:26 | [https://youtu.be/-UlSXMG0xPs](https://youtu.be/-UlSXMG0xPs) | OrchardCMS/OrchardCore |
 | [Sitemaps for Localized Content and Razor Pages](videos/sitemaps-localized-and-razor-pages) | 4:18 | [https://youtu.be/1nxII1bpURA](https://youtu.be/1nxII1bpURA) | OrchardCMS/OrchardCore |
 | [SMS: Configure a Provider and Send a Test Message](videos/sms-settings) | 4:16 | [https://youtu.be/f_C50Hp40A8](https://youtu.be/f_C50Hp40A8) | OrchardCMS/OrchardCore |
-| [Source Generators: Less Boilerplate in Your Modules](videos/source-generators) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Source Generators: Less Boilerplate in Your Modules](videos/source-generators) | 5:36 | [https://youtu.be/JqeMrAxt5Ns](https://youtu.be/JqeMrAxt5Ns) | OrchardCMS/OrchardCore |
 | [Geo Point Field: Add Locations to Content Items](videos/spatial-geo-point-field) | 4:03 | [https://youtu.be/NyJDG0sIVs8](https://youtu.be/NyJDG0sIVs8) | OrchardCMS/OrchardCore |
 | [Content Fields Indexing: Query Fields With SQL](videos/sql-indexing-content-fields) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Starter Recipes: Choose How Your Site Starts](videos/starter-recipes) | 6:02 | [https://youtu.be/VtnARneJ6GY](https://youtu.be/VtnARneJ6GY) | OrchardCMS/OrchardCore |
