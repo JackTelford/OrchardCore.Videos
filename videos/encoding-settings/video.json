@@ -67,5 +67,10 @@
     "pullRequest": null,
     "feature": "guide:guides/encoding-settings"
   },
-  "length": "3:40"
+  "length": "3:40",
+  "youtube": {
+    "id": "He1i1TEmgkw",
+    "url": "https://youtu.be/He1i1TEmgkw",
+    "version": "v1"
+  }
 }
