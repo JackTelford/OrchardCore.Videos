@@ -39,7 +39,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Write a Background Task: Schedules, Locks and Monitoring](videos/background-tasks-developer) | 6:18 | [https://youtu.be/Qht_XWdKHLc](https://youtu.be/Qht_XWdKHLc) | OrchardCMS/OrchardCore |
 | [Blazor: A Blazor Server Front End for Orchard Core Content](videos/blazor-cms) | 7:38 | [https://youtu.be/3-LRamRbYBc](https://youtu.be/3-LRamRbYBc) | OrchardCMS/OrchardCore |
 | [Build a Blog: Posts, Categories, Tags and a Menu](videos/build-a-blog) | 6:45 | [https://youtu.be/Wu3KvCqOhkQ](https://youtu.be/Wu3KvCqOhkQ) | OrchardCMS/OrchardCore |
-| [Launch a Coming Soon Page While You Build Your Site](videos/build-a-coming-soon-page) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Launch a Coming Soon Page While You Build Your Site](videos/build-a-coming-soon-page) | 4:07 | [https://youtu.be/UDUaR46vPZ4](https://youtu.be/UDUaR46vPZ4) | OrchardCMS/OrchardCore |
 | [Build a Company Website With the Agency Theme](videos/build-a-company-website) | 7:38 | [https://youtu.be/8z2sq65-xWs](https://youtu.be/8z2sq65-xWs) | OrchardCMS/OrchardCore |
 | [Build a Headless Site: Content in Orchard Core, Front End Anywhere](videos/build-a-headless-site) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Build a Landing Page With Flows, Widgets and Layers](videos/build-a-landing-page) | 6:10 | [https://youtu.be/ta8TipzNdOs](https://youtu.be/ta8TipzNdOs) | OrchardCMS/OrchardCore |

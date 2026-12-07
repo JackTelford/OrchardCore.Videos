@@ -7000,7 +7000,7 @@
     "docs": [
       "src/docs/reference/modules/Themes/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 4.0,
     "words": 600,
     "contentCommit": "",
@@ -7008,9 +7008,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/516",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "build-a-coming-soon-page/v1",
+    "youtubeId": "UDUaR46vPZ4",
+    "publishedOn": "2026-12-07",
     "notes": ""
   },
   {
