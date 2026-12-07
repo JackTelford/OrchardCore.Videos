@@ -7000,14 +7000,14 @@
     "docs": [
       "src/docs/reference/modules/Themes/README.md"
     ],
-    "status": "content-ready",
+    "status": "in-review",
     "estimatedMinutes": 4.0,
     "words": 600,
     "contentCommit": "",
-    "recordedBy": "",
-    "recordedOn": "",
+    "recordedBy": "wipke",
+    "recordedOn": "2026-11-17",
     "reviewedBy": "",
-    "pullRequest": "",
+    "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/516",
     "release": "",
     "youtubeId": "",
     "publishedOn": "",

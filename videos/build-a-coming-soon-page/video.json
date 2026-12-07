@@ -22,7 +22,40 @@
     "Orchard Core",
     "Build a Site"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:13",
+      "title": "Why a Coming Soon page"
+    },
+    {
+      "time": "0:40",
+      "title": "Choose the recipe"
+    },
+    {
+      "time": "1:05",
+      "title": "The page visitors see"
+    },
+    {
+      "time": "1:37",
+      "title": "Change the message"
+    },
+    {
+      "time": "2:31",
+      "title": "Sign-ups"
+    },
+    {
+      "time": "3:24",
+      "title": "Launch the site"
+    },
+    {
+      "time": "3:54",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation: Starter Recipes",
@@ -48,5 +81,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "TheComingSoonTheme"
-  }
+  },
+  "length": "4:07"
 }
