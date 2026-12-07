@@ -24,7 +24,44 @@
     "Orchard Core",
     "Build a Site"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "What a catalog needs"
+    },
+    {
+      "time": "0:53",
+      "title": "Create the content types"
+    },
+    {
+      "time": "2:16",
+      "title": "Group products in categories"
+    },
+    {
+      "time": "3:52",
+      "title": "Upload product pictures"
+    },
+    {
+      "time": "4:41",
+      "title": "Add products"
+    },
+    {
+      "time": "5:35",
+      "title": "Add search"
+    },
+    {
+      "time": "7:53",
+      "title": "Recap"
+    },
+    {
+      "time": "8:08",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation: Content Types",
@@ -71,5 +108,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.ContentTypes"
-  }
+  },
+  "length": "8:18"
 }
