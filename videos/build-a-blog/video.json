@@ -111,5 +111,10 @@
     "pullRequest": null,
     "feature": "TheBlogTheme"
   },
-  "length": "6:45"
+  "length": "6:45",
+  "youtube": {
+    "id": "Wu3KvCqOhkQ",
+    "url": "https://youtu.be/Wu3KvCqOhkQ",
+    "version": "v1"
+  }
 }

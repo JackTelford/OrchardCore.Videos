@@ -6813,7 +6813,7 @@
       "src/docs/reference/modules/Menu/README.md",
       "src/docs/reference/modules/Autoroute/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 7.0,
     "words": 1048,
     "contentCommit": "",
@@ -6821,9 +6821,9 @@
     "recordedOn": "2026-11-16",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/510",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "build-a-blog/v1",
+    "youtubeId": "Wu3KvCqOhkQ",
+    "publishedOn": "2026-12-07",
     "notes": ""
   },
   {
