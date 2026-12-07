@@ -22,7 +22,40 @@
     "Orchard Core",
     "Getting Started"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "How the dashboard works"
+    },
+    {
+      "time": "0:53",
+      "title": "Enable the dashboard"
+    },
+    {
+      "time": "1:31",
+      "title": "Add a widget"
+    },
+    {
+      "time": "2:20",
+      "title": "Arrange and manage widgets"
+    },
+    {
+      "time": "3:27",
+      "title": "Who sees the dashboard"
+    },
+    {
+      "time": "4:12",
+      "title": "Your own widget types"
+    },
+    {
+      "time": "4:36",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation",
@@ -44,5 +77,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.AdminDashboard"
-  }
+  },
+  "length": "4:48"
 }
