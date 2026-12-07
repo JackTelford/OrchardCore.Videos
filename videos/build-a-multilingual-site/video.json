@@ -24,7 +24,48 @@
     "Orchard Core",
     "Build a Site"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "How a multilingual site works"
+    },
+    {
+      "time": "1:15",
+      "title": "Enable the features"
+    },
+    {
+      "time": "1:51",
+      "title": "Add the cultures"
+    },
+    {
+      "time": "2:38",
+      "title": "Make a type translatable"
+    },
+    {
+      "time": "3:12",
+      "title": "Translate a page"
+    },
+    {
+      "time": "4:40",
+      "title": "Add the culture picker"
+    },
+    {
+      "time": "5:25",
+      "title": "Switch languages on the site"
+    },
+    {
+      "time": "6:09",
+      "title": "How the picker chooses a page"
+    },
+    {
+      "time": "6:40",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation: Localization",
@@ -56,5 +97,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Localization"
-  }
+  },
+  "length": "6:56"
 }
