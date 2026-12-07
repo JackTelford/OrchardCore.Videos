@@ -26,7 +26,44 @@
     "Orchard Core",
     "Build a Site"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "The Agency recipe"
+    },
+    {
+      "time": "1:12",
+      "title": "The starting site"
+    },
+    {
+      "time": "2:01",
+      "title": "Edit the landing page"
+    },
+    {
+      "time": "3:24",
+      "title": "Add a contact form"
+    },
+    {
+      "time": "5:44",
+      "title": "Add the page to the menu"
+    },
+    {
+      "time": "6:52",
+      "title": "The finished site"
+    },
+    {
+      "time": "7:11",
+      "title": "What you built"
+    },
+    {
+      "time": "7:28",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation: Bag part",
@@ -64,5 +101,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "TheAgencyTheme"
-  }
+  },
+  "length": "7:38"
 }
