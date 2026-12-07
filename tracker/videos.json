@@ -6911,7 +6911,7 @@
       "src/docs/reference/modules/Widgets/README.md",
       "src/docs/reference/modules/Layers/README.md"
     ],
-    "status": "in-review",
+    "status": "published",
     "estimatedMinutes": 5.8,
     "words": 870,
     "contentCommit": "",
@@ -6919,9 +6919,9 @@
     "recordedOn": "2026-11-17",
     "reviewedBy": "",
     "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/513",
-    "release": "",
-    "youtubeId": "",
-    "publishedOn": "",
+    "release": "build-a-landing-page/v1",
+    "youtubeId": "ta8TipzNdOs",
+    "publishedOn": "2026-12-07",
     "notes": ""
   },
   {

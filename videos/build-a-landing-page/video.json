@@ -96,5 +96,10 @@
     "pullRequest": null,
     "feature": "OrchardCore.Flows"
   },
-  "length": "6:10"
+  "length": "6:10",
+  "youtube": {
+    "id": "ta8TipzNdOs",
+    "url": "https://youtu.be/ta8TipzNdOs",
+    "version": "v1"
+  }
 }
