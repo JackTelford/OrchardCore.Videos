@@ -6778,14 +6778,14 @@
     "docs": [
       "src/docs/guides/encoding-settings/README.md"
     ],
-    "status": "recorded",
+    "status": "in-review",
     "estimatedMinutes": 3.3,
     "words": 496,
     "contentCommit": "",
     "recordedBy": "wipke",
     "recordedOn": "2026-11-16",
     "reviewedBy": "",
-    "pullRequest": "",
+    "pullRequest": "https://github.com/OrchardCMS/OrchardCore.Videos/pull/509",
     "release": "",
     "youtubeId": "",
     "publishedOn": "",
