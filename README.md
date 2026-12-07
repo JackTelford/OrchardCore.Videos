@@ -43,7 +43,7 @@ to make a video again, or to change how it appears on YouTube.
 | [Build a Company Website With the Agency Theme](videos/build-a-company-website) | 7:38 | [https://youtu.be/8z2sq65-xWs](https://youtu.be/8z2sq65-xWs) | OrchardCMS/OrchardCore |
 | [Build a Headless Site: Content in Orchard Core, Front End Anywhere](videos/build-a-headless-site) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Build a Landing Page With Flows, Widgets and Layers](videos/build-a-landing-page) | 6:10 | [https://youtu.be/ta8TipzNdOs](https://youtu.be/ta8TipzNdOs) | OrchardCMS/OrchardCore |
-| [Build a Members Area: Registration, Roles and Members-Only Pages](videos/build-a-members-area) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Build a Members Area: Registration, Roles and Members-Only Pages](videos/build-a-members-area) | 7:36 | [https://youtu.be/zkYk-F01wQg](https://youtu.be/zkYk-F01wQg) | OrchardCMS/OrchardCore |
 | [Build a Multilingual Site: Cultures, Translations and a Picker](videos/build-a-multilingual-site) |  | not uploaded | OrchardCMS/OrchardCore |
 | [Build a Product Catalog: Types, Categories and Search](videos/build-a-product-catalog) | 8:18 | [https://youtu.be/8SKaGmirXX4](https://youtu.be/8SKaGmirXX4) | OrchardCMS/OrchardCore |
 | [Configuration: appsettings, Environment Variables and Tenants](videos/configuration-appsettings) | 6:58 | [https://youtu.be/I4IaYm3DQ4I](https://youtu.be/I4IaYm3DQ4I) | OrchardCMS/OrchardCore |
