@@ -23,7 +23,56 @@
     "Orchard Core",
     "Build a Site"
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:13",
+      "title": "How a members area works"
+    },
+    {
+      "time": "1:08",
+      "title": "Let visitors register"
+    },
+    {
+      "time": "2:03",
+      "title": "Make the page type securable"
+    },
+    {
+      "time": "2:42",
+      "title": "Create the Member role"
+    },
+    {
+      "time": "3:22",
+      "title": "Close the type to visitors"
+    },
+    {
+      "time": "4:12",
+      "title": "Add a members-only page"
+    },
+    {
+      "time": "4:44",
+      "title": "A visitor signs up"
+    },
+    {
+      "time": "5:27",
+      "title": "Approve the sign-up"
+    },
+    {
+      "time": "6:07",
+      "title": "Sign in as a member"
+    },
+    {
+      "time": "6:41",
+      "title": "Other ways to sign up"
+    },
+    {
+      "time": "7:20",
+      "title": "Wrap-up"
+    }
+  ],
   "links": [
     {
       "label": "Documentation: Roles",
@@ -70,5 +119,6 @@
     "repository": "OrchardCMS/OrchardCore",
     "pullRequest": null,
     "feature": "OrchardCore.Users.Registration"
-  }
+  },
+  "length": "7:36"
 }
